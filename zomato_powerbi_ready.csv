@@ -1,0 +1,1501 @@
+id,restaurant_name,online_order,book_table,rating,votes,location,rest_type,cuisines,approx_cost_two
+1,McDonald's,Yes,No,3.5,138,Jayanagar,"Pub, Bar",Burgers,977
+2,Barbeque Nation,Yes,Yes,4.6,929,Jayanagar,Quick Bites,Fast Food,462
+3,McDonald's,No,No,3.3,1006,Jayanagar,Café,South Indian,228
+4,Truffles,Yes,No,3.6,658,HSR Layout,Café,Biryani,1481
+5,KFC,No,Yes,3.6,566,Whitefield,Delivery Only,North Indian,1114
+6,Dominos,Yes,Yes,4.0,287,Whitefield,Delivery Only,Desserts,1391
+7,Truffles,No,No,4.2,314,Indiranagar,"Pub, Bar",Biryani,257
+8,McDonald's,No,No,4.8,370,Whitefield,Delivery Only,Biryani,1291
+9,Truffles,No,Yes,4.0,218,HSR Layout,Quick Bites,Burgers,366
+10,KFC,Yes,Yes,4.9,988,Jayanagar,Casual Dining,Fast Food,807
+11,McDonald's,No,No,3.3,784,Indiranagar,"Pub, Bar",Continental,1141
+12,Truffles,No,No,4.4,780,BTM Layout,Café,Biryani,1613
+13,McDonald's,Yes,Yes,3.7,825,Indiranagar,Delivery Only,North Indian,540
+14,McDonald's,Yes,Yes,4.9,980,HSR Layout,Delivery Only,Continental,1035
+15,KFC,Yes,No,3.7,1380,Jayanagar,Delivery Only,South Indian,1129
+16,Paradise Biryani,No,No,3.7,867,Whitefield,Casual Dining,Desserts,1717
+17,KFC,No,No,3.5,1446,Koramangala,Casual Dining,Fast Food,636
+18,Chai Point,No,No,4.7,300,Indiranagar,Café,Biryani,861
+19,McDonald's,No,No,3.8,1223,Jayanagar,Casual Dining,South Indian,399
+20,Paradise Biryani,No,No,4.7,1307,BTM Layout,Quick Bites,Burgers,272
+21,Pizza Hut,Yes,Yes,3.9,351,BTM Layout,Café,Biryani,229
+22,Truffles,No,Yes,3.8,1358,Koramangala,Café,South Indian,1234
+23,Pizza Hut,Yes,No,3.3,751,Koramangala,"Pub, Bar",Continental,928
+24,McDonald's,Yes,Yes,3.9,1021,MG Road,Café,Biryani,1479
+25,Pizza Hut,Yes,Yes,4.0,616,HSR Layout,Café,South Indian,600
+26,Paradise Biryani,Yes,Yes,4.7,1193,Jayanagar,Quick Bites,Desserts,1081
+27,McDonald's,Yes,Yes,4.4,884,Koramangala,Delivery Only,North Indian,192
+28,Barbeque Nation,No,No,3.9,201,Indiranagar,Café,South Indian,152
+29,Pizza Hut,No,Yes,4.6,784,Koramangala,Delivery Only,Burgers,1450
+30,Social,No,Yes,4.9,1059,Indiranagar,Quick Bites,Burgers,1052
+31,Chai Point,Yes,Yes,4.7,1070,MG Road,Café,Fast Food,1444
+32,Pizza Hut,Yes,Yes,3.6,43,Jayanagar,Quick Bites,Fast Food,945
+33,McDonald's,No,Yes,3.7,201,HSR Layout,Delivery Only,Biryani,1539
+34,McDonald's,Yes,Yes,4.2,357,MG Road,"Pub, Bar",Biryani,875
+35,Dominos,Yes,No,3.8,433,Koramangala,Quick Bites,Fast Food,1396
+36,Truffles,Yes,No,3.3,157,MG Road,Quick Bites,Desserts,911
+37,Barbeque Nation,No,Yes,3.3,144,HSR Layout,Café,Desserts,189
+38,McDonald's,Yes,Yes,3.6,444,MG Road,Delivery Only,Biryani,732
+39,Chai Point,Yes,No,4.6,1229,Whitefield,Delivery Only,Continental,1163
+40,Social,No,No,3.3,1017,Jayanagar,Casual Dining,South Indian,434
+41,Pizza Hut,No,No,4.6,87,Koramangala,Casual Dining,North Indian,354
+42,Barbeque Nation,No,No,3.8,996,BTM Layout,Delivery Only,Continental,1753
+43,Empire Restaurant,No,No,4.6,438,Jayanagar,Quick Bites,Desserts,1316
+44,Pizza Hut,Yes,Yes,3.3,1418,Whitefield,Quick Bites,Fast Food,780
+45,Paradise Biryani,Yes,Yes,3.6,646,Whitefield,Delivery Only,South Indian,1318
+46,Empire Restaurant,No,Yes,3.2,1223,Koramangala,Café,Desserts,1576
+47,Truffles,No,No,4.6,1209,Indiranagar,"Pub, Bar",North Indian,1702
+48,Pizza Hut,Yes,Yes,3.9,1280,Jayanagar,"Pub, Bar",Continental,1026
+49,Pizza Hut,Yes,Yes,4.4,365,BTM Layout,Café,Burgers,613
+50,Barbeque Nation,Yes,Yes,3.7,670,Whitefield,Quick Bites,Continental,1545
+51,KFC,Yes,No,4.1,400,Whitefield,"Pub, Bar",Biryani,206
+52,KFC,No,Yes,3.8,97,MG Road,Café,Continental,562
+53,Truffles,Yes,Yes,3.7,195,Koramangala,Quick Bites,South Indian,1707
+54,Truffles,Yes,Yes,4.4,643,Jayanagar,Quick Bites,Biryani,1262
+55,McDonald's,Yes,No,3.6,1063,BTM Layout,Casual Dining,Burgers,363
+56,Social,No,Yes,4.5,1431,Koramangala,Quick Bites,Desserts,319
+57,Paradise Biryani,Yes,No,4.1,1086,Whitefield,"Pub, Bar",South Indian,600
+58,McDonald's,Yes,Yes,3.4,106,Koramangala,"Pub, Bar",Desserts,770
+59,KFC,No,No,3.3,53,HSR Layout,Café,Burgers,1659
+60,McDonald's,Yes,Yes,3.5,42,Whitefield,Casual Dining,Fast Food,875
+61,Barbeque Nation,Yes,No,4.4,300,BTM Layout,"Pub, Bar",Desserts,960
+62,KFC,Yes,No,3.7,82,Indiranagar,"Pub, Bar",Desserts,1266
+63,McDonald's,Yes,No,4.6,1245,MG Road,Café,Fast Food,855
+64,Dominos,Yes,Yes,3.7,457,Indiranagar,Café,Biryani,582
+65,Empire Restaurant,Yes,Yes,4.5,1206,Indiranagar,"Pub, Bar",Continental,728
+66,Truffles,No,Yes,3.4,39,Koramangala,"Pub, Bar",North Indian,963
+67,KFC,No,Yes,4.0,555,Jayanagar,Casual Dining,Burgers,1341
+68,Dominos,Yes,Yes,4.0,578,HSR Layout,Quick Bites,Biryani,1431
+69,McDonald's,Yes,Yes,4.2,680,BTM Layout,Quick Bites,Burgers,799
+70,McDonald's,No,No,4.9,1045,BTM Layout,Quick Bites,Fast Food,752
+71,Truffles,Yes,No,4.0,874,Jayanagar,Casual Dining,Fast Food,1673
+72,Chai Point,No,No,4.2,1170,HSR Layout,Delivery Only,Desserts,179
+73,Barbeque Nation,Yes,No,3.6,1308,MG Road,Café,Biryani,903
+74,Truffles,Yes,Yes,4.6,286,BTM Layout,Casual Dining,Desserts,1677
+75,Chai Point,No,Yes,4.2,951,Indiranagar,Casual Dining,Continental,835
+76,Social,No,No,4.9,485,BTM Layout,"Pub, Bar",South Indian,1623
+77,Chai Point,Yes,No,4.1,677,MG Road,Café,Desserts,381
+78,Truffles,No,No,3.8,1361,Koramangala,Delivery Only,Fast Food,1700
+79,Pizza Hut,No,No,4.0,1170,Indiranagar,Casual Dining,Desserts,940
+80,Empire Restaurant,No,Yes,4.7,827,Koramangala,Quick Bites,Continental,1637
+81,Empire Restaurant,Yes,No,3.3,48,MG Road,Café,South Indian,1478
+82,KFC,Yes,Yes,3.8,1229,MG Road,Casual Dining,Continental,1393
+83,McDonald's,Yes,No,4.5,1396,Koramangala,Casual Dining,Fast Food,414
+84,McDonald's,No,No,3.8,858,HSR Layout,Café,Biryani,1398
+85,Truffles,No,Yes,3.9,152,Indiranagar,Casual Dining,Biryani,739
+86,Paradise Biryani,No,No,4.7,38,Koramangala,Café,South Indian,304
+87,KFC,Yes,Yes,4.2,88,HSR Layout,Quick Bites,North Indian,1236
+88,Social,Yes,Yes,4.2,1143,BTM Layout,Casual Dining,North Indian,483
+89,Pizza Hut,No,Yes,3.7,437,BTM Layout,Delivery Only,Desserts,1028
+90,Chai Point,No,No,3.8,1456,MG Road,Café,Burgers,1055
+91,Dominos,Yes,Yes,4.0,244,BTM Layout,Delivery Only,Fast Food,185
+92,McDonald's,Yes,Yes,4.5,661,MG Road,Casual Dining,South Indian,558
+93,Empire Restaurant,No,No,4.8,513,Indiranagar,Quick Bites,North Indian,272
+94,Social,No,Yes,3.9,494,MG Road,Café,Continental,1454
+95,KFC,Yes,No,3.3,261,MG Road,Delivery Only,South Indian,313
+96,Truffles,No,Yes,3.7,960,HSR Layout,Casual Dining,Continental,1780
+97,Barbeque Nation,No,No,3.5,907,HSR Layout,"Pub, Bar",Desserts,1092
+98,KFC,No,Yes,3.8,1220,Whitefield,Delivery Only,Desserts,1383
+99,Social,No,Yes,4.7,615,Koramangala,Café,Desserts,248
+100,Empire Restaurant,No,Yes,4.4,1177,Jayanagar,Quick Bites,Biryani,711
+101,Truffles,No,Yes,4.8,470,Koramangala,Café,Continental,1266
+102,Pizza Hut,No,No,3.4,348,Jayanagar,Quick Bites,Desserts,1170
+103,KFC,No,Yes,4.2,1199,Indiranagar,"Pub, Bar",North Indian,188
+104,McDonald's,No,Yes,4.6,448,BTM Layout,Casual Dining,Biryani,751
+105,Empire Restaurant,No,No,3.5,1249,HSR Layout,"Pub, Bar",Burgers,855
+106,Pizza Hut,No,No,4.3,831,Koramangala,Quick Bites,South Indian,1662
+107,Chai Point,No,Yes,4.3,755,MG Road,Café,Biryani,1479
+108,KFC,Yes,Yes,3.7,759,Indiranagar,"Pub, Bar",South Indian,651
+109,McDonald's,Yes,No,3.4,78,Indiranagar,Casual Dining,Burgers,732
+110,Barbeque Nation,Yes,No,3.4,1282,Koramangala,Delivery Only,Desserts,1101
+111,Empire Restaurant,Yes,No,4.6,723,Whitefield,Café,Fast Food,980
+112,Barbeque Nation,No,Yes,4.3,1468,BTM Layout,Quick Bites,Desserts,421
+113,Pizza Hut,Yes,No,3.5,763,MG Road,Quick Bites,Burgers,1096
+114,Pizza Hut,Yes,Yes,3.6,738,BTM Layout,"Pub, Bar",Fast Food,1438
+115,Social,No,No,4.5,838,Koramangala,Quick Bites,Desserts,437
+116,Pizza Hut,No,No,4.6,953,BTM Layout,"Pub, Bar",Fast Food,1341
+117,Paradise Biryani,Yes,Yes,4.9,1298,Koramangala,Casual Dining,Burgers,1760
+118,Paradise Biryani,No,Yes,4.1,327,MG Road,Café,Fast Food,942
+119,Social,No,Yes,4.5,716,Jayanagar,Casual Dining,Biryani,1617
+120,Paradise Biryani,Yes,No,3.5,1315,MG Road,Quick Bites,South Indian,776
+121,Pizza Hut,Yes,Yes,4.4,216,BTM Layout,Casual Dining,North Indian,850
+122,KFC,No,No,4.5,1055,Koramangala,Delivery Only,Desserts,323
+123,Pizza Hut,No,Yes,4.5,1407,HSR Layout,Casual Dining,South Indian,1112
+124,Social,No,Yes,4.1,1071,Jayanagar,Café,Desserts,1577
+125,Dominos,Yes,No,3.4,265,Whitefield,Casual Dining,South Indian,1018
+126,Empire Restaurant,No,Yes,3.7,1331,HSR Layout,Quick Bites,North Indian,954
+127,Empire Restaurant,No,No,4.7,99,HSR Layout,Quick Bites,Burgers,151
+128,Chai Point,Yes,No,3.9,1039,MG Road,Casual Dining,North Indian,339
+129,KFC,No,No,4.9,849,Koramangala,Delivery Only,Burgers,636
+130,KFC,Yes,Yes,4.0,781,Koramangala,Delivery Only,South Indian,785
+131,Paradise Biryani,Yes,Yes,4.5,279,Koramangala,Delivery Only,Continental,873
+132,KFC,Yes,Yes,3.3,320,Jayanagar,Casual Dining,Continental,1766
+133,Pizza Hut,No,No,3.4,564,Jayanagar,Casual Dining,Desserts,1560
+134,Paradise Biryani,No,Yes,4.6,689,BTM Layout,Delivery Only,Desserts,1476
+135,KFC,Yes,No,3.6,1039,Whitefield,Quick Bites,Fast Food,1633
+136,Empire Restaurant,Yes,Yes,3.9,877,BTM Layout,"Pub, Bar",Burgers,472
+137,Truffles,No,Yes,4.9,1416,HSR Layout,Café,Biryani,1420
+138,Chai Point,No,No,4.1,1172,BTM Layout,Casual Dining,Biryani,436
+139,Dominos,Yes,Yes,4.5,872,Koramangala,Casual Dining,North Indian,943
+140,McDonald's,No,No,3.7,1005,BTM Layout,"Pub, Bar",Continental,1637
+141,Dominos,No,Yes,4.3,662,Koramangala,Delivery Only,South Indian,1384
+142,Chai Point,Yes,Yes,4.7,245,Whitefield,Quick Bites,Burgers,1709
+143,Social,No,No,3.9,1495,BTM Layout,Quick Bites,Burgers,1603
+144,Social,Yes,Yes,4.3,1485,Koramangala,"Pub, Bar",South Indian,183
+145,Empire Restaurant,No,Yes,4.2,1031,Jayanagar,Casual Dining,Fast Food,530
+146,Paradise Biryani,Yes,Yes,4.3,599,MG Road,Quick Bites,Continental,498
+147,McDonald's,No,No,4.3,817,Whitefield,Quick Bites,Continental,1417
+148,Social,No,No,3.6,1474,BTM Layout,Delivery Only,Desserts,198
+149,Chai Point,No,Yes,3.4,1422,Koramangala,Quick Bites,Biryani,855
+150,Social,No,Yes,3.8,677,HSR Layout,Delivery Only,Biryani,1610
+151,Truffles,Yes,Yes,3.7,239,HSR Layout,Quick Bites,Fast Food,335
+152,Empire Restaurant,Yes,Yes,3.5,1348,HSR Layout,Quick Bites,Continental,362
+153,Chai Point,No,Yes,3.6,481,MG Road,Café,Continental,1682
+154,Pizza Hut,Yes,No,3.9,1253,Whitefield,Casual Dining,South Indian,912
+155,Barbeque Nation,Yes,No,3.7,768,Whitefield,"Pub, Bar",Desserts,379
+156,Dominos,Yes,Yes,4.2,166,HSR Layout,Quick Bites,Continental,984
+157,Empire Restaurant,No,No,3.8,1413,Koramangala,"Pub, Bar",Burgers,1493
+158,Pizza Hut,Yes,Yes,3.4,663,HSR Layout,"Pub, Bar",Burgers,235
+159,Empire Restaurant,Yes,Yes,3.2,248,Jayanagar,Casual Dining,Burgers,758
+160,Social,No,No,3.4,884,Indiranagar,"Pub, Bar",Fast Food,183
+161,Social,No,Yes,4.8,1427,Indiranagar,Casual Dining,Biryani,623
+162,Chai Point,Yes,No,4.4,1417,BTM Layout,Casual Dining,North Indian,948
+163,Empire Restaurant,No,Yes,3.2,633,HSR Layout,Casual Dining,North Indian,1297
+164,Paradise Biryani,Yes,Yes,4.2,992,Indiranagar,"Pub, Bar",Desserts,500
+165,Empire Restaurant,Yes,Yes,4.8,1158,Indiranagar,Casual Dining,Desserts,1291
+166,Empire Restaurant,Yes,Yes,3.6,117,Indiranagar,Casual Dining,North Indian,331
+167,Pizza Hut,Yes,Yes,4.1,1348,HSR Layout,Café,South Indian,940
+168,KFC,No,Yes,4.1,813,BTM Layout,Delivery Only,Continental,1134
+169,Pizza Hut,Yes,Yes,4.8,1127,MG Road,Quick Bites,South Indian,1306
+170,Truffles,Yes,No,4.8,189,BTM Layout,Delivery Only,Desserts,1582
+171,Social,No,Yes,3.2,1423,HSR Layout,Delivery Only,Biryani,358
+172,Paradise Biryani,Yes,Yes,3.3,849,Jayanagar,Casual Dining,South Indian,422
+173,Chai Point,Yes,No,3.8,1425,Indiranagar,Quick Bites,Burgers,1512
+174,Dominos,Yes,No,3.4,756,BTM Layout,Casual Dining,North Indian,1421
+175,Pizza Hut,Yes,No,4.3,215,BTM Layout,"Pub, Bar",Burgers,1234
+176,Social,No,No,4.0,204,Indiranagar,Casual Dining,Fast Food,869
+177,Chai Point,No,Yes,4.3,410,MG Road,Delivery Only,North Indian,326
+178,Pizza Hut,No,No,4.9,572,Koramangala,"Pub, Bar",Desserts,1501
+179,Social,No,No,3.8,952,Indiranagar,Casual Dining,North Indian,994
+180,Pizza Hut,No,Yes,4.4,616,BTM Layout,"Pub, Bar",Fast Food,327
+181,Chai Point,No,No,4.7,1402,Koramangala,Delivery Only,South Indian,1776
+182,McDonald's,No,No,3.7,525,Jayanagar,Casual Dining,Continental,1700
+183,Barbeque Nation,No,No,4.2,1077,Jayanagar,"Pub, Bar",Burgers,1170
+184,Truffles,No,Yes,3.2,881,MG Road,Casual Dining,Desserts,1463
+185,McDonald's,Yes,Yes,3.8,552,BTM Layout,Casual Dining,Continental,458
+186,Chai Point,No,No,4.3,1103,MG Road,Delivery Only,Desserts,1727
+187,Chai Point,No,Yes,3.8,1214,Whitefield,Delivery Only,Biryani,1284
+188,Paradise Biryani,No,Yes,4.6,174,HSR Layout,Delivery Only,Continental,1658
+189,Chai Point,No,No,4.2,172,Indiranagar,Casual Dining,Fast Food,1032
+190,Chai Point,Yes,Yes,3.8,696,BTM Layout,"Pub, Bar",Burgers,1199
+191,Barbeque Nation,Yes,No,3.4,1011,MG Road,"Pub, Bar",Burgers,1449
+192,Truffles,No,Yes,3.5,1302,HSR Layout,Café,North Indian,1623
+193,Paradise Biryani,No,No,3.6,1330,HSR Layout,Casual Dining,North Indian,856
+194,Social,No,Yes,4.1,802,Koramangala,Delivery Only,Desserts,949
+195,McDonald's,Yes,No,4.6,789,MG Road,Casual Dining,South Indian,1278
+196,McDonald's,Yes,Yes,3.8,874,Koramangala,Delivery Only,Burgers,980
+197,Social,Yes,No,4.4,1136,Indiranagar,"Pub, Bar",Biryani,1447
+198,Barbeque Nation,Yes,No,3.4,482,MG Road,Quick Bites,North Indian,1234
+199,Pizza Hut,Yes,Yes,3.3,1253,BTM Layout,Café,Desserts,1205
+200,Empire Restaurant,Yes,Yes,4.1,688,Indiranagar,Delivery Only,Fast Food,885
+201,KFC,No,No,4.7,1274,Whitefield,"Pub, Bar",Continental,659
+202,KFC,Yes,No,4.2,792,BTM Layout,Quick Bites,Continental,893
+203,Pizza Hut,No,Yes,3.9,694,Jayanagar,Casual Dining,Burgers,762
+204,Pizza Hut,No,Yes,4.8,690,Indiranagar,"Pub, Bar",North Indian,966
+205,Empire Restaurant,No,Yes,4.8,1386,Koramangala,Quick Bites,Fast Food,1581
+206,Empire Restaurant,No,Yes,4.8,925,BTM Layout,Café,North Indian,290
+207,Dominos,Yes,Yes,4.2,488,BTM Layout,Quick Bites,Biryani,1609
+208,Truffles,Yes,Yes,3.9,965,Koramangala,Café,Fast Food,1723
+209,McDonald's,Yes,Yes,4.2,1367,Indiranagar,Café,Desserts,971
+210,Paradise Biryani,No,Yes,3.7,340,Whitefield,Quick Bites,Fast Food,531
+211,KFC,No,No,3.4,1471,BTM Layout,Delivery Only,South Indian,1089
+212,Paradise Biryani,No,Yes,3.3,814,BTM Layout,Café,Biryani,924
+213,Social,No,No,3.4,327,HSR Layout,"Pub, Bar",Fast Food,523
+214,Pizza Hut,Yes,No,4.0,104,Koramangala,Delivery Only,South Indian,172
+215,KFC,No,Yes,3.3,1127,Jayanagar,"Pub, Bar",Desserts,446
+216,Truffles,No,No,3.8,473,BTM Layout,"Pub, Bar",Biryani,1493
+217,Social,No,No,3.3,1175,BTM Layout,Casual Dining,North Indian,202
+218,Barbeque Nation,No,Yes,4.0,772,BTM Layout,Delivery Only,Fast Food,430
+219,McDonald's,No,Yes,3.9,114,Jayanagar,"Pub, Bar",North Indian,154
+220,Barbeque Nation,No,Yes,3.6,951,BTM Layout,Café,South Indian,985
+221,McDonald's,Yes,No,3.9,1382,Koramangala,Quick Bites,Fast Food,235
+222,Pizza Hut,Yes,Yes,4.6,1445,HSR Layout,Delivery Only,Desserts,733
+223,Chai Point,Yes,No,4.5,841,Koramangala,Café,North Indian,1578
+224,Dominos,No,No,4.5,780,BTM Layout,Casual Dining,South Indian,288
+225,Pizza Hut,No,Yes,4.7,1379,Koramangala,Delivery Only,North Indian,580
+226,Barbeque Nation,Yes,No,4.3,1003,MG Road,Casual Dining,Desserts,1480
+227,Empire Restaurant,No,No,4.1,244,Jayanagar,"Pub, Bar",Burgers,1364
+228,Paradise Biryani,Yes,Yes,4.3,419,Whitefield,"Pub, Bar",North Indian,880
+229,Paradise Biryani,Yes,Yes,3.5,1326,Koramangala,Café,Biryani,309
+230,Paradise Biryani,Yes,No,4.7,80,MG Road,Café,Biryani,1444
+231,Social,No,Yes,3.6,870,MG Road,"Pub, Bar",Continental,1640
+232,Truffles,No,No,4.0,1309,HSR Layout,"Pub, Bar",Desserts,932
+233,Chai Point,No,Yes,3.5,1129,HSR Layout,Café,North Indian,869
+234,Chai Point,No,No,3.9,297,Whitefield,Quick Bites,Biryani,1609
+235,Paradise Biryani,No,Yes,4.8,279,MG Road,Casual Dining,Burgers,375
+236,Pizza Hut,No,Yes,4.0,465,BTM Layout,Café,Fast Food,1606
+237,Chai Point,Yes,No,4.3,686,Jayanagar,Café,North Indian,1372
+238,Dominos,Yes,Yes,4.1,1267,BTM Layout,Quick Bites,Desserts,997
+239,Pizza Hut,Yes,Yes,4.8,1409,BTM Layout,Quick Bites,South Indian,790
+240,Barbeque Nation,Yes,No,4.1,1348,Indiranagar,"Pub, Bar",Desserts,721
+241,Paradise Biryani,No,No,3.8,286,Jayanagar,Delivery Only,South Indian,1580
+242,Social,No,No,4.0,668,Indiranagar,Casual Dining,Biryani,1628
+243,Barbeque Nation,No,No,4.7,844,Indiranagar,"Pub, Bar",South Indian,305
+244,Barbeque Nation,Yes,No,3.5,1347,Indiranagar,"Pub, Bar",North Indian,1641
+245,Social,Yes,No,4.3,1079,HSR Layout,"Pub, Bar",Continental,566
+246,Paradise Biryani,Yes,No,3.9,1422,MG Road,Casual Dining,North Indian,1387
+247,Pizza Hut,No,Yes,4.4,856,Koramangala,Café,North Indian,709
+248,Dominos,Yes,No,4.3,613,Whitefield,Quick Bites,Biryani,158
+249,McDonald's,No,No,3.8,328,Jayanagar,Delivery Only,Burgers,250
+250,Pizza Hut,Yes,Yes,3.9,1193,MG Road,Casual Dining,Continental,1303
+251,Paradise Biryani,Yes,No,4.8,842,Whitefield,"Pub, Bar",North Indian,441
+252,Truffles,No,No,3.3,1240,MG Road,Quick Bites,North Indian,979
+253,KFC,No,No,4.7,873,Jayanagar,Casual Dining,Biryani,982
+254,KFC,Yes,Yes,4.2,637,Whitefield,Quick Bites,South Indian,420
+255,Empire Restaurant,No,Yes,3.9,293,Indiranagar,Quick Bites,South Indian,637
+256,Dominos,Yes,Yes,3.4,849,HSR Layout,Café,South Indian,985
+257,Dominos,Yes,Yes,4.3,42,MG Road,Café,Fast Food,1535
+258,Pizza Hut,No,No,4.4,136,MG Road,Café,North Indian,1425
+259,Truffles,No,No,4.7,27,Indiranagar,Café,Burgers,1555
+260,Pizza Hut,No,No,4.0,258,BTM Layout,Casual Dining,Biryani,783
+261,Pizza Hut,No,Yes,4.7,738,HSR Layout,"Pub, Bar",Burgers,437
+262,McDonald's,No,Yes,4.6,1056,Jayanagar,Delivery Only,South Indian,1159
+263,Chai Point,Yes,No,4.9,544,BTM Layout,Café,Desserts,492
+264,McDonald's,No,No,4.5,875,Whitefield,Café,Biryani,169
+265,Barbeque Nation,Yes,No,4.6,959,Indiranagar,Café,Burgers,1726
+266,Pizza Hut,No,Yes,4.5,738,Whitefield,Café,South Indian,398
+267,KFC,No,No,4.3,672,Jayanagar,"Pub, Bar",Biryani,1440
+268,KFC,No,No,4.3,1240,BTM Layout,Quick Bites,Biryani,884
+269,Barbeque Nation,No,No,4.1,1283,HSR Layout,Casual Dining,Desserts,437
+270,Dominos,Yes,Yes,3.8,732,BTM Layout,Quick Bites,Biryani,907
+271,Dominos,Yes,No,3.6,1164,Indiranagar,Café,Desserts,759
+272,Empire Restaurant,No,No,3.9,171,BTM Layout,Casual Dining,Burgers,700
+273,Empire Restaurant,Yes,Yes,3.5,538,Jayanagar,"Pub, Bar",Burgers,891
+274,Social,Yes,Yes,3.8,256,HSR Layout,Delivery Only,South Indian,1050
+275,Barbeque Nation,Yes,No,4.6,1279,Koramangala,Delivery Only,Continental,630
+276,Pizza Hut,No,No,4.5,1121,HSR Layout,Delivery Only,Continental,763
+277,Social,No,No,4.4,968,Indiranagar,"Pub, Bar",Fast Food,984
+278,Paradise Biryani,No,No,4.1,959,Koramangala,Café,South Indian,420
+279,Empire Restaurant,No,Yes,4.2,607,Indiranagar,Delivery Only,South Indian,706
+280,Truffles,Yes,No,3.2,260,Koramangala,Quick Bites,Biryani,1131
+281,Social,Yes,No,4.6,931,MG Road,Café,South Indian,682
+282,Empire Restaurant,No,No,3.6,630,BTM Layout,Café,Burgers,229
+283,McDonald's,Yes,Yes,4.8,971,HSR Layout,"Pub, Bar",Fast Food,236
+284,Pizza Hut,No,No,4.0,1051,Koramangala,Café,Biryani,772
+285,McDonald's,Yes,Yes,3.9,1439,Jayanagar,Casual Dining,Burgers,618
+286,Truffles,No,Yes,4.5,1419,Jayanagar,"Pub, Bar",South Indian,254
+287,KFC,Yes,Yes,3.3,1318,BTM Layout,Café,Fast Food,489
+288,McDonald's,Yes,No,4.2,802,MG Road,Quick Bites,North Indian,1158
+289,Pizza Hut,No,No,4.4,278,HSR Layout,Quick Bites,Continental,525
+290,Chai Point,No,Yes,4.1,1310,Koramangala,Delivery Only,Continental,1800
+291,McDonald's,Yes,No,4.6,481,Indiranagar,"Pub, Bar",Fast Food,243
+292,Barbeque Nation,No,Yes,4.6,99,Jayanagar,Casual Dining,Biryani,1651
+293,Pizza Hut,Yes,No,4.6,644,Jayanagar,Café,Continental,1602
+294,Empire Restaurant,No,No,3.5,338,Koramangala,Quick Bites,Biryani,379
+295,Barbeque Nation,Yes,No,4.8,900,BTM Layout,Quick Bites,Desserts,1302
+296,Barbeque Nation,No,Yes,3.5,758,Koramangala,"Pub, Bar",Biryani,329
+297,KFC,No,No,3.2,637,BTM Layout,"Pub, Bar",North Indian,959
+298,McDonald's,No,No,3.7,591,HSR Layout,Delivery Only,Desserts,1648
+299,Chai Point,Yes,Yes,4.4,1301,Indiranagar,Quick Bites,Continental,1284
+300,Social,Yes,Yes,4.0,1000,HSR Layout,"Pub, Bar",Desserts,333
+301,Empire Restaurant,Yes,Yes,4.6,1024,MG Road,Delivery Only,Desserts,738
+302,Barbeque Nation,No,No,3.6,1147,Jayanagar,Café,South Indian,991
+303,Pizza Hut,Yes,No,3.5,372,BTM Layout,Café,Desserts,1413
+304,Barbeque Nation,Yes,No,4.6,489,Jayanagar,"Pub, Bar",Desserts,1485
+305,Paradise Biryani,No,Yes,4.6,442,MG Road,Quick Bites,Continental,281
+306,Truffles,No,Yes,4.7,1092,BTM Layout,Café,Desserts,1673
+307,McDonald's,Yes,Yes,3.3,424,Jayanagar,"Pub, Bar",Fast Food,985
+308,Chai Point,No,Yes,4.2,236,BTM Layout,Casual Dining,Biryani,1191
+309,Dominos,Yes,No,4.5,1216,MG Road,Delivery Only,Burgers,1492
+310,Chai Point,No,No,4.5,854,Jayanagar,Café,Continental,1168
+311,Dominos,No,No,4.7,319,BTM Layout,Delivery Only,Fast Food,1704
+312,Barbeque Nation,No,No,4.5,1217,MG Road,Café,Desserts,772
+313,Barbeque Nation,Yes,No,4.2,57,HSR Layout,Delivery Only,Fast Food,1746
+314,Dominos,No,Yes,4.2,1016,MG Road,"Pub, Bar",Biryani,1299
+315,Dominos,No,Yes,4.5,1308,MG Road,Quick Bites,North Indian,1516
+316,KFC,No,Yes,4.2,107,Jayanagar,Delivery Only,Burgers,879
+317,Social,No,Yes,3.5,1304,BTM Layout,Café,Continental,1635
+318,Truffles,No,Yes,3.6,800,Koramangala,Delivery Only,Fast Food,1255
+319,Pizza Hut,No,No,4.5,1044,HSR Layout,Café,Continental,1584
+320,Social,No,Yes,4.8,143,MG Road,Café,South Indian,787
+321,Barbeque Nation,No,Yes,3.2,561,MG Road,Delivery Only,Fast Food,670
+322,Dominos,Yes,No,4.7,1225,Koramangala,Quick Bites,North Indian,1252
+323,Truffles,No,Yes,4.2,552,HSR Layout,Casual Dining,Continental,677
+324,McDonald's,No,Yes,4.1,752,HSR Layout,Café,Burgers,1668
+325,Paradise Biryani,No,No,3.3,220,BTM Layout,"Pub, Bar",Fast Food,259
+326,Social,No,Yes,4.8,1459,MG Road,Quick Bites,North Indian,349
+327,Barbeque Nation,Yes,No,4.6,128,BTM Layout,Café,Desserts,1449
+328,Chai Point,Yes,No,4.7,1171,Whitefield,Quick Bites,Continental,918
+329,Pizza Hut,No,Yes,4.7,938,Indiranagar,"Pub, Bar",Fast Food,368
+330,Social,No,Yes,3.9,141,Jayanagar,Casual Dining,Continental,1395
+331,Barbeque Nation,Yes,Yes,4.9,824,HSR Layout,"Pub, Bar",Burgers,692
+332,Chai Point,Yes,No,3.7,620,Jayanagar,Delivery Only,Desserts,527
+333,Empire Restaurant,No,Yes,4.5,138,Jayanagar,Quick Bites,Fast Food,1281
+334,Social,No,No,3.5,630,Whitefield,"Pub, Bar",Biryani,1280
+335,Social,No,Yes,4.7,1112,BTM Layout,Delivery Only,Desserts,918
+336,Truffles,Yes,No,3.3,1405,Jayanagar,Café,Fast Food,1643
+337,KFC,Yes,Yes,3.8,1035,Jayanagar,"Pub, Bar",Burgers,1513
+338,Dominos,No,No,4.6,666,MG Road,Casual Dining,Burgers,1145
+339,Pizza Hut,Yes,No,3.3,1385,BTM Layout,Delivery Only,Burgers,973
+340,Barbeque Nation,Yes,No,4.7,1294,Koramangala,Quick Bites,Burgers,495
+341,Empire Restaurant,Yes,No,4.4,1296,Whitefield,"Pub, Bar",South Indian,555
+342,McDonald's,No,Yes,4.8,256,HSR Layout,Delivery Only,Biryani,847
+343,McDonald's,Yes,No,3.6,569,Whitefield,Casual Dining,Burgers,1278
+344,Chai Point,Yes,No,4.6,93,Koramangala,Café,Burgers,668
+345,Empire Restaurant,Yes,No,3.7,583,Koramangala,Quick Bites,Continental,1764
+346,Empire Restaurant,No,Yes,3.7,264,BTM Layout,Café,Burgers,228
+347,Pizza Hut,No,Yes,4.4,365,Jayanagar,Delivery Only,Fast Food,601
+348,Pizza Hut,Yes,No,3.5,158,Koramangala,Quick Bites,North Indian,1707
+349,Truffles,No,Yes,3.4,907,BTM Layout,Casual Dining,Biryani,680
+350,Empire Restaurant,Yes,No,4.8,1448,HSR Layout,Café,Biryani,213
+351,Dominos,No,Yes,3.4,954,Whitefield,Quick Bites,Desserts,1756
+352,Empire Restaurant,Yes,No,3.6,1314,Koramangala,Café,Fast Food,817
+353,Paradise Biryani,No,No,3.8,591,Indiranagar,Quick Bites,North Indian,356
+354,McDonald's,Yes,Yes,4.9,995,MG Road,Delivery Only,Continental,773
+355,KFC,Yes,No,3.2,401,MG Road,Quick Bites,South Indian,1275
+356,Empire Restaurant,No,No,4.4,246,Indiranagar,"Pub, Bar",Fast Food,1085
+357,Dominos,No,No,4.3,570,Koramangala,Delivery Only,North Indian,1261
+358,Barbeque Nation,No,No,3.3,331,Jayanagar,Quick Bites,North Indian,701
+359,Dominos,No,No,4.1,1155,MG Road,"Pub, Bar",Biryani,801
+360,Barbeque Nation,No,Yes,3.9,131,Jayanagar,Café,Fast Food,1438
+361,Dominos,Yes,No,3.4,1405,Whitefield,Casual Dining,North Indian,886
+362,Barbeque Nation,Yes,Yes,3.2,559,Jayanagar,Casual Dining,Biryani,1077
+363,Social,No,Yes,4.1,671,Koramangala,Café,Desserts,1360
+364,Chai Point,No,Yes,4.4,784,MG Road,Casual Dining,Biryani,804
+365,KFC,Yes,No,3.5,558,HSR Layout,Casual Dining,Burgers,1680
+366,McDonald's,Yes,No,4.1,1225,Whitefield,Café,Burgers,190
+367,Pizza Hut,No,No,4.7,683,BTM Layout,Quick Bites,Desserts,1595
+368,McDonald's,Yes,Yes,4.2,732,HSR Layout,"Pub, Bar",Burgers,1508
+369,Dominos,No,Yes,3.9,1355,Indiranagar,"Pub, Bar",Fast Food,171
+370,Pizza Hut,Yes,No,4.2,794,Jayanagar,Casual Dining,Continental,969
+371,Chai Point,Yes,Yes,3.6,718,Indiranagar,Delivery Only,North Indian,887
+372,Barbeque Nation,Yes,Yes,3.6,1086,BTM Layout,Quick Bites,Biryani,836
+373,Empire Restaurant,No,No,3.3,65,Whitefield,Delivery Only,Burgers,264
+374,Dominos,Yes,No,3.9,1213,Koramangala,Delivery Only,Burgers,1004
+375,Barbeque Nation,No,No,4.7,1357,MG Road,"Pub, Bar",Burgers,705
+376,Empire Restaurant,Yes,Yes,4.9,679,Jayanagar,Café,Desserts,1139
+377,Barbeque Nation,Yes,Yes,3.3,992,Whitefield,Casual Dining,Biryani,1581
+378,McDonald's,Yes,No,4.3,836,Jayanagar,Café,Burgers,558
+379,KFC,Yes,No,3.5,233,Jayanagar,Casual Dining,South Indian,489
+380,Paradise Biryani,Yes,Yes,3.4,1068,Jayanagar,Quick Bites,Fast Food,494
+381,Paradise Biryani,No,Yes,4.0,457,Whitefield,Café,North Indian,1215
+382,Social,No,Yes,4.4,552,Indiranagar,Café,Fast Food,1174
+383,Chai Point,No,Yes,3.8,821,Jayanagar,Café,South Indian,1589
+384,Truffles,Yes,No,3.6,797,Jayanagar,Quick Bites,North Indian,1480
+385,Social,Yes,Yes,3.6,874,HSR Layout,"Pub, Bar",Burgers,1323
+386,KFC,Yes,Yes,3.7,374,Whitefield,Café,Fast Food,1684
+387,Empire Restaurant,No,No,3.5,1375,Whitefield,Delivery Only,Biryani,825
+388,KFC,Yes,No,3.4,699,Koramangala,Delivery Only,North Indian,1024
+389,KFC,No,Yes,3.4,1011,Koramangala,Café,Continental,329
+390,McDonald's,No,Yes,4.1,990,BTM Layout,"Pub, Bar",Fast Food,1396
+391,Paradise Biryani,No,No,4.7,387,Whitefield,"Pub, Bar",Desserts,1723
+392,Social,No,No,4.3,1206,Whitefield,Café,North Indian,774
+393,Pizza Hut,Yes,Yes,3.7,528,HSR Layout,Delivery Only,Biryani,1577
+394,Barbeque Nation,Yes,Yes,4.1,787,HSR Layout,Delivery Only,Burgers,1422
+395,Empire Restaurant,No,Yes,3.5,504,Indiranagar,Quick Bites,South Indian,771
+396,Dominos,Yes,Yes,4.3,542,Jayanagar,Casual Dining,Burgers,1051
+397,Truffles,No,Yes,4.8,537,Indiranagar,Delivery Only,Biryani,1006
+398,KFC,Yes,No,4.0,175,Jayanagar,Delivery Only,North Indian,576
+399,Paradise Biryani,No,No,4.1,525,Indiranagar,Delivery Only,Desserts,1183
+400,Empire Restaurant,Yes,Yes,3.7,569,Koramangala,Café,Biryani,1657
+401,Dominos,No,No,4.7,653,Koramangala,Quick Bites,Biryani,581
+402,Chai Point,No,No,3.8,718,BTM Layout,Casual Dining,Desserts,814
+403,McDonald's,Yes,No,4.2,219,HSR Layout,Quick Bites,North Indian,360
+404,KFC,Yes,No,4.1,673,Jayanagar,Casual Dining,Fast Food,622
+405,Empire Restaurant,Yes,No,4.3,1391,Indiranagar,"Pub, Bar",Biryani,1448
+406,Barbeque Nation,Yes,No,3.8,32,HSR Layout,Quick Bites,South Indian,1569
+407,Truffles,Yes,No,3.3,100,MG Road,Delivery Only,Continental,1282
+408,Dominos,Yes,Yes,4.8,1158,HSR Layout,Casual Dining,Burgers,510
+409,Social,No,No,3.6,323,BTM Layout,Casual Dining,Desserts,1438
+410,KFC,No,Yes,4.0,269,Koramangala,Casual Dining,South Indian,1669
+411,McDonald's,Yes,No,4.2,218,Whitefield,Casual Dining,South Indian,857
+412,Empire Restaurant,No,No,4.6,1342,MG Road,Delivery Only,Desserts,274
+413,Dominos,Yes,No,4.3,1101,BTM Layout,Quick Bites,Continental,1041
+414,Barbeque Nation,No,No,4.7,1022,HSR Layout,Quick Bites,Desserts,703
+415,Truffles,No,Yes,4.3,1163,BTM Layout,Delivery Only,Biryani,595
+416,Barbeque Nation,Yes,Yes,3.9,338,Jayanagar,Delivery Only,Burgers,1060
+417,Dominos,No,Yes,3.2,24,MG Road,Café,Continental,806
+418,Barbeque Nation,No,No,4.6,1124,Indiranagar,Quick Bites,Continental,1544
+419,McDonald's,No,No,4.9,1382,Jayanagar,"Pub, Bar",Continental,683
+420,McDonald's,Yes,Yes,4.5,1282,Jayanagar,Café,Fast Food,1735
+421,McDonald's,No,No,4.1,119,BTM Layout,"Pub, Bar",Continental,1708
+422,Chai Point,No,Yes,4.1,869,MG Road,Delivery Only,North Indian,982
+423,McDonald's,Yes,Yes,3.4,856,Whitefield,Casual Dining,Continental,1384
+424,Empire Restaurant,Yes,No,4.4,55,HSR Layout,Casual Dining,Desserts,1783
+425,Dominos,No,Yes,3.2,343,HSR Layout,Delivery Only,Desserts,792
+426,Dominos,Yes,No,3.4,1215,BTM Layout,Casual Dining,North Indian,1473
+427,Barbeque Nation,Yes,Yes,4.0,292,Whitefield,"Pub, Bar",Burgers,812
+428,Barbeque Nation,Yes,Yes,4.2,1164,Koramangala,Quick Bites,Continental,468
+429,Barbeque Nation,No,No,4.5,1146,MG Road,"Pub, Bar",Burgers,962
+430,Barbeque Nation,Yes,Yes,4.4,480,Whitefield,Café,Biryani,518
+431,KFC,No,No,4.2,31,Jayanagar,Quick Bites,Desserts,607
+432,McDonald's,Yes,Yes,3.6,555,BTM Layout,Casual Dining,Fast Food,1567
+433,Social,No,Yes,3.8,845,HSR Layout,Café,Continental,831
+434,Social,No,No,3.5,672,Koramangala,Quick Bites,Continental,1350
+435,Paradise Biryani,No,Yes,4.7,1265,Whitefield,Quick Bites,North Indian,921
+436,Dominos,Yes,Yes,3.6,1122,BTM Layout,Quick Bites,Continental,973
+437,Pizza Hut,Yes,Yes,3.7,242,MG Road,Delivery Only,Continental,1053
+438,Empire Restaurant,Yes,No,4.8,1141,HSR Layout,Café,South Indian,1513
+439,Social,No,Yes,4.6,334,BTM Layout,Café,Burgers,1599
+440,Truffles,No,No,4.0,138,MG Road,Quick Bites,Desserts,1021
+441,Chai Point,No,Yes,4.5,56,MG Road,Casual Dining,Desserts,1707
+442,Truffles,No,No,3.3,228,Koramangala,Café,Burgers,953
+443,Empire Restaurant,No,Yes,4.9,1418,HSR Layout,Quick Bites,Burgers,1500
+444,Social,No,Yes,4.4,578,Koramangala,Delivery Only,Desserts,1302
+445,KFC,No,Yes,4.7,57,HSR Layout,Casual Dining,South Indian,1198
+446,Pizza Hut,Yes,No,4.0,984,HSR Layout,Quick Bites,Desserts,265
+447,Chai Point,Yes,Yes,4.1,447,Whitefield,"Pub, Bar",South Indian,188
+448,Dominos,No,No,3.6,1400,Indiranagar,Casual Dining,South Indian,1547
+449,Chai Point,Yes,No,4.5,493,Indiranagar,"Pub, Bar",Burgers,1786
+450,Social,Yes,No,3.4,300,BTM Layout,Quick Bites,South Indian,1693
+451,Empire Restaurant,No,Yes,3.6,1260,BTM Layout,Quick Bites,Desserts,1084
+452,Truffles,No,Yes,4.7,950,Koramangala,Café,Continental,454
+453,Truffles,No,Yes,4.3,755,Indiranagar,"Pub, Bar",Biryani,1295
+454,Pizza Hut,Yes,No,3.7,716,BTM Layout,Casual Dining,Biryani,1720
+455,Paradise Biryani,Yes,Yes,3.6,570,Koramangala,"Pub, Bar",North Indian,212
+456,Paradise Biryani,Yes,Yes,3.9,1471,MG Road,Delivery Only,South Indian,1432
+457,Empire Restaurant,Yes,Yes,3.6,166,Koramangala,Casual Dining,North Indian,213
+458,Chai Point,Yes,No,3.3,1350,MG Road,"Pub, Bar",Burgers,849
+459,Empire Restaurant,Yes,No,3.3,1203,BTM Layout,"Pub, Bar",Desserts,578
+460,Social,No,No,3.5,1165,MG Road,Delivery Only,Desserts,405
+461,McDonald's,Yes,No,3.7,666,HSR Layout,Quick Bites,Biryani,1655
+462,Dominos,Yes,Yes,3.8,800,HSR Layout,Delivery Only,Biryani,330
+463,KFC,Yes,No,3.3,287,MG Road,Delivery Only,South Indian,1397
+464,Paradise Biryani,Yes,No,3.7,1412,Indiranagar,Quick Bites,North Indian,300
+465,Pizza Hut,No,Yes,4.7,1244,MG Road,Casual Dining,North Indian,1506
+466,Truffles,No,No,4.0,1182,MG Road,"Pub, Bar",South Indian,1666
+467,Paradise Biryani,No,Yes,3.8,1415,HSR Layout,Café,Continental,655
+468,Truffles,No,No,4.3,1195,BTM Layout,Café,North Indian,1501
+469,Barbeque Nation,No,No,4.1,183,BTM Layout,Café,North Indian,252
+470,Truffles,Yes,Yes,4.5,1376,Jayanagar,Quick Bites,North Indian,1577
+471,Truffles,Yes,No,4.8,1238,MG Road,Casual Dining,Biryani,709
+472,Dominos,No,No,3.6,1477,Koramangala,"Pub, Bar",Fast Food,691
+473,Barbeque Nation,No,No,4.6,327,MG Road,Casual Dining,South Indian,1108
+474,Truffles,No,Yes,3.5,437,Whitefield,Quick Bites,Desserts,909
+475,Social,Yes,No,4.1,1253,Whitefield,"Pub, Bar",Continental,1631
+476,Empire Restaurant,No,No,4.0,1032,HSR Layout,Casual Dining,Fast Food,824
+477,KFC,No,Yes,3.6,42,MG Road,Casual Dining,Burgers,1505
+478,Truffles,Yes,Yes,3.2,614,MG Road,Café,Desserts,1746
+479,Truffles,Yes,No,4.6,1327,Indiranagar,Café,South Indian,1778
+480,Dominos,Yes,No,4.3,276,Koramangala,Café,North Indian,323
+481,Barbeque Nation,No,No,4.7,927,MG Road,"Pub, Bar",North Indian,1654
+482,Social,No,No,4.4,622,BTM Layout,Quick Bites,Biryani,1267
+483,Truffles,Yes,Yes,4.7,1094,Jayanagar,"Pub, Bar",Burgers,1447
+484,Dominos,No,No,3.4,24,BTM Layout,"Pub, Bar",South Indian,772
+485,Paradise Biryani,Yes,No,3.3,59,HSR Layout,"Pub, Bar",South Indian,1545
+486,KFC,Yes,No,3.5,1063,MG Road,Casual Dining,South Indian,879
+487,Pizza Hut,No,Yes,3.5,158,MG Road,Casual Dining,Burgers,1508
+488,Barbeque Nation,Yes,Yes,3.2,1195,Jayanagar,Quick Bites,Desserts,283
+489,Chai Point,Yes,No,4.8,1340,Koramangala,Café,Biryani,1505
+490,Paradise Biryani,No,Yes,4.4,1318,Koramangala,Quick Bites,Biryani,1727
+491,Truffles,No,Yes,4.7,991,Koramangala,Casual Dining,Burgers,535
+492,Barbeque Nation,Yes,No,3.5,1305,HSR Layout,Quick Bites,Continental,556
+493,KFC,No,No,4.8,486,Jayanagar,Quick Bites,Continental,1441
+494,Pizza Hut,Yes,Yes,4.2,1468,BTM Layout,Café,North Indian,1654
+495,Pizza Hut,No,Yes,3.9,982,MG Road,Café,North Indian,849
+496,Truffles,Yes,No,3.6,159,HSR Layout,"Pub, Bar",Continental,1468
+497,Social,No,Yes,4.2,1430,Whitefield,Quick Bites,Burgers,341
+498,Paradise Biryani,No,No,3.3,1093,BTM Layout,Café,North Indian,352
+499,Paradise Biryani,Yes,Yes,4.8,1478,Koramangala,Delivery Only,North Indian,539
+500,Empire Restaurant,Yes,Yes,3.5,894,Whitefield,"Pub, Bar",Continental,959
+501,KFC,Yes,Yes,3.8,348,Indiranagar,Casual Dining,Desserts,494
+502,Barbeque Nation,Yes,Yes,4.0,108,MG Road,"Pub, Bar",North Indian,1337
+503,Paradise Biryani,Yes,No,4.1,640,MG Road,"Pub, Bar",Fast Food,1314
+504,Pizza Hut,Yes,No,3.6,1139,Koramangala,Café,Desserts,275
+505,Social,No,Yes,3.3,1295,HSR Layout,Delivery Only,North Indian,482
+506,Barbeque Nation,No,No,3.6,955,Whitefield,Delivery Only,Desserts,1438
+507,KFC,Yes,No,4.5,974,HSR Layout,"Pub, Bar",South Indian,1052
+508,Paradise Biryani,No,Yes,4.6,194,Jayanagar,Café,South Indian,1604
+509,KFC,No,No,4.8,654,Indiranagar,Quick Bites,Fast Food,408
+510,Chai Point,No,No,3.9,979,Koramangala,Café,Desserts,923
+511,KFC,Yes,Yes,3.5,578,Jayanagar,Delivery Only,North Indian,667
+512,Pizza Hut,No,No,4.6,917,BTM Layout,Café,Burgers,1238
+513,Paradise Biryani,No,Yes,3.8,313,BTM Layout,Delivery Only,North Indian,516
+514,Dominos,No,Yes,3.9,581,Koramangala,Quick Bites,Burgers,670
+515,KFC,Yes,Yes,3.5,1348,Koramangala,Delivery Only,North Indian,1428
+516,Empire Restaurant,Yes,No,3.3,632,Whitefield,Casual Dining,Biryani,1050
+517,Paradise Biryani,Yes,Yes,3.4,376,Whitefield,Casual Dining,Continental,393
+518,McDonald's,No,No,3.8,368,Whitefield,"Pub, Bar",Burgers,718
+519,Social,Yes,No,3.4,85,Jayanagar,Quick Bites,South Indian,456
+520,Dominos,Yes,Yes,3.9,27,MG Road,Quick Bites,Desserts,387
+521,Dominos,No,No,3.5,419,Indiranagar,Delivery Only,North Indian,1523
+522,Dominos,Yes,No,4.9,768,Jayanagar,Café,South Indian,1789
+523,Social,Yes,Yes,4.1,832,Jayanagar,Casual Dining,Biryani,362
+524,Pizza Hut,No,No,3.7,830,Jayanagar,Café,South Indian,454
+525,Dominos,Yes,Yes,4.5,283,Jayanagar,Casual Dining,Burgers,384
+526,Barbeque Nation,Yes,Yes,4.7,942,Jayanagar,Café,Fast Food,1112
+527,McDonald's,Yes,Yes,3.3,202,Jayanagar,"Pub, Bar",Fast Food,937
+528,Pizza Hut,No,No,4.3,806,HSR Layout,Quick Bites,South Indian,1362
+529,Pizza Hut,Yes,No,4.8,913,HSR Layout,Quick Bites,South Indian,1293
+530,Barbeque Nation,No,Yes,4.2,222,Koramangala,Delivery Only,Desserts,1482
+531,Social,Yes,No,3.5,1003,Koramangala,Delivery Only,South Indian,1203
+532,McDonald's,Yes,No,3.2,1266,MG Road,"Pub, Bar",Biryani,804
+533,Truffles,Yes,No,3.5,1121,Jayanagar,Casual Dining,Continental,1012
+534,Social,No,Yes,4.8,583,HSR Layout,"Pub, Bar",South Indian,1171
+535,KFC,No,No,4.8,974,Indiranagar,Delivery Only,Desserts,1173
+536,Barbeque Nation,No,No,4.2,1023,Koramangala,"Pub, Bar",South Indian,852
+537,McDonald's,No,Yes,3.5,23,HSR Layout,Delivery Only,Burgers,1354
+538,Dominos,No,No,4.4,813,MG Road,Café,South Indian,930
+539,Paradise Biryani,Yes,Yes,4.4,1494,Jayanagar,Delivery Only,Biryani,1679
+540,Paradise Biryani,No,No,3.4,328,Indiranagar,Quick Bites,North Indian,668
+541,Social,Yes,No,3.5,719,Koramangala,Casual Dining,Fast Food,1146
+542,KFC,Yes,Yes,3.8,724,BTM Layout,Delivery Only,South Indian,253
+543,Empire Restaurant,No,Yes,4.9,1288,Indiranagar,Café,Biryani,336
+544,KFC,No,Yes,3.3,701,MG Road,Delivery Only,Biryani,217
+545,Social,Yes,No,4.2,991,Indiranagar,Delivery Only,Biryani,1437
+546,Barbeque Nation,Yes,Yes,3.9,575,Koramangala,Casual Dining,Continental,1248
+547,Empire Restaurant,Yes,Yes,4.2,862,Whitefield,Delivery Only,North Indian,1591
+548,Pizza Hut,No,Yes,3.5,608,MG Road,"Pub, Bar",North Indian,854
+549,Social,Yes,No,4.9,977,MG Road,Delivery Only,Fast Food,1459
+550,Dominos,Yes,Yes,4.4,93,BTM Layout,Quick Bites,Fast Food,1619
+551,Paradise Biryani,No,Yes,4.6,461,Jayanagar,Quick Bites,Biryani,509
+552,Chai Point,Yes,Yes,4.0,322,Jayanagar,Quick Bites,Continental,1790
+553,Empire Restaurant,Yes,No,4.5,939,Indiranagar,Quick Bites,Desserts,1297
+554,Paradise Biryani,No,Yes,3.7,1163,Koramangala,Café,Continental,226
+555,Social,Yes,No,3.8,1239,Koramangala,Casual Dining,Burgers,1104
+556,Dominos,Yes,No,4.2,33,Jayanagar,Delivery Only,Fast Food,1521
+557,Truffles,No,No,4.9,297,Whitefield,Delivery Only,South Indian,447
+558,Empire Restaurant,No,Yes,3.4,936,Jayanagar,Delivery Only,Continental,413
+559,McDonald's,Yes,No,4.5,1376,Jayanagar,Delivery Only,Continental,425
+560,Social,Yes,No,3.5,484,Indiranagar,Café,North Indian,832
+561,KFC,Yes,Yes,3.5,533,Koramangala,Café,Burgers,272
+562,Truffles,No,Yes,3.8,1116,HSR Layout,Casual Dining,Biryani,1279
+563,Social,No,Yes,3.3,1294,Whitefield,Café,Burgers,1735
+564,Barbeque Nation,No,Yes,4.0,913,Indiranagar,Delivery Only,Biryani,1178
+565,Truffles,Yes,No,4.1,865,Koramangala,Casual Dining,South Indian,566
+566,Truffles,Yes,No,3.8,432,Whitefield,"Pub, Bar",South Indian,1522
+567,Chai Point,No,Yes,4.1,122,BTM Layout,Quick Bites,Fast Food,1503
+568,Chai Point,Yes,No,4.0,767,Jayanagar,"Pub, Bar",Continental,981
+569,Pizza Hut,No,No,3.4,735,Jayanagar,"Pub, Bar",South Indian,409
+570,Paradise Biryani,Yes,No,4.2,1440,Indiranagar,Casual Dining,Fast Food,234
+571,Social,No,No,4.5,716,Indiranagar,Delivery Only,Continental,1539
+572,KFC,Yes,Yes,3.5,508,Whitefield,Quick Bites,Biryani,1783
+573,Barbeque Nation,No,Yes,4.4,351,BTM Layout,Casual Dining,South Indian,1449
+574,Truffles,No,Yes,4.0,365,Jayanagar,Delivery Only,Fast Food,432
+575,McDonald's,No,Yes,3.6,1228,BTM Layout,Café,Fast Food,480
+576,Social,Yes,Yes,4.4,1494,Jayanagar,Casual Dining,Burgers,1727
+577,Truffles,Yes,No,4.4,898,HSR Layout,Café,Continental,613
+578,Dominos,No,Yes,4.6,656,Indiranagar,"Pub, Bar",Continental,1775
+579,Empire Restaurant,Yes,No,4.6,203,HSR Layout,Quick Bites,North Indian,1656
+580,Chai Point,No,No,3.3,407,Jayanagar,Delivery Only,Fast Food,570
+581,Dominos,Yes,No,4.7,440,Jayanagar,"Pub, Bar",Continental,698
+582,Pizza Hut,No,No,4.5,836,MG Road,"Pub, Bar",Fast Food,1072
+583,Chai Point,No,No,4.9,1087,MG Road,Café,Fast Food,766
+584,Paradise Biryani,No,No,3.6,130,Koramangala,Delivery Only,Burgers,328
+585,Pizza Hut,Yes,No,4.7,704,BTM Layout,Delivery Only,North Indian,1029
+586,Social,Yes,No,4.0,865,BTM Layout,Quick Bites,Biryani,1558
+587,Paradise Biryani,Yes,Yes,4.5,1174,Koramangala,Café,North Indian,1033
+588,McDonald's,No,No,4.7,1349,Jayanagar,Quick Bites,North Indian,213
+589,Truffles,No,No,3.3,277,HSR Layout,Delivery Only,Biryani,1276
+590,KFC,Yes,Yes,3.2,258,Jayanagar,"Pub, Bar",Fast Food,1172
+591,Paradise Biryani,Yes,No,3.2,938,BTM Layout,Quick Bites,Continental,453
+592,Empire Restaurant,Yes,Yes,4.2,1083,HSR Layout,Quick Bites,South Indian,987
+593,Chai Point,Yes,No,3.4,912,Indiranagar,Delivery Only,South Indian,1206
+594,Barbeque Nation,Yes,No,4.3,1287,HSR Layout,"Pub, Bar",Burgers,857
+595,Barbeque Nation,Yes,Yes,4.6,492,Whitefield,Café,Biryani,884
+596,Paradise Biryani,Yes,Yes,4.5,338,MG Road,Café,Burgers,1350
+597,Dominos,Yes,Yes,4.7,1089,MG Road,Quick Bites,Fast Food,494
+598,Empire Restaurant,No,Yes,3.8,1083,Whitefield,Quick Bites,Fast Food,1603
+599,KFC,Yes,Yes,3.6,344,BTM Layout,Casual Dining,Burgers,1676
+600,Empire Restaurant,Yes,No,4.2,66,Koramangala,"Pub, Bar",Burgers,774
+601,McDonald's,Yes,Yes,4.0,857,HSR Layout,Delivery Only,Biryani,993
+602,Paradise Biryani,Yes,Yes,3.7,541,Koramangala,Delivery Only,North Indian,244
+603,Barbeque Nation,Yes,Yes,4.1,1126,Indiranagar,Quick Bites,Biryani,295
+604,Chai Point,No,Yes,4.0,1495,Jayanagar,Café,Biryani,1355
+605,Empire Restaurant,No,No,4.4,1229,Koramangala,Casual Dining,Desserts,873
+606,McDonald's,Yes,Yes,3.2,1134,Koramangala,Delivery Only,Continental,302
+607,Chai Point,Yes,No,3.8,286,MG Road,Casual Dining,Continental,1348
+608,McDonald's,No,No,3.5,152,Koramangala,"Pub, Bar",Desserts,376
+609,Paradise Biryani,Yes,Yes,3.5,1250,Whitefield,Casual Dining,South Indian,999
+610,Barbeque Nation,No,No,4.6,952,Indiranagar,Quick Bites,South Indian,363
+611,Truffles,Yes,Yes,4.6,1463,MG Road,Café,Fast Food,804
+612,Pizza Hut,Yes,No,4.7,106,Koramangala,Café,Burgers,1038
+613,Chai Point,No,Yes,4.9,698,Jayanagar,Café,Fast Food,1340
+614,Paradise Biryani,No,No,3.3,1059,Koramangala,Quick Bites,Biryani,820
+615,Empire Restaurant,No,Yes,3.3,308,Indiranagar,Café,South Indian,1487
+616,McDonald's,Yes,Yes,4.0,105,Whitefield,Delivery Only,Continental,720
+617,KFC,Yes,Yes,4.4,111,Jayanagar,Casual Dining,South Indian,825
+618,Social,No,No,3.9,883,HSR Layout,Quick Bites,Biryani,338
+619,Dominos,No,No,4.1,1033,BTM Layout,Quick Bites,Biryani,1635
+620,Truffles,Yes,Yes,4.6,743,Koramangala,Café,Continental,652
+621,Empire Restaurant,No,Yes,4.5,265,BTM Layout,Café,Desserts,1156
+622,Paradise Biryani,Yes,Yes,3.7,1110,Jayanagar,Casual Dining,Fast Food,1340
+623,McDonald's,No,Yes,4.6,99,BTM Layout,Quick Bites,South Indian,309
+624,Empire Restaurant,No,Yes,4.1,1259,Jayanagar,Delivery Only,Fast Food,200
+625,Truffles,Yes,No,3.9,449,Koramangala,Café,North Indian,1607
+626,Chai Point,No,No,4.6,708,Koramangala,Casual Dining,Fast Food,1255
+627,Chai Point,No,Yes,4.8,1392,BTM Layout,Delivery Only,Burgers,457
+628,KFC,Yes,No,4.6,1156,Jayanagar,Delivery Only,Biryani,1053
+629,McDonald's,Yes,No,3.3,1384,Jayanagar,"Pub, Bar",South Indian,1101
+630,McDonald's,No,Yes,4.7,1446,Jayanagar,Quick Bites,Biryani,912
+631,Paradise Biryani,Yes,Yes,3.9,850,BTM Layout,"Pub, Bar",Fast Food,1588
+632,Barbeque Nation,No,No,3.4,415,Koramangala,"Pub, Bar",Desserts,807
+633,Barbeque Nation,No,No,4.5,540,Whitefield,Casual Dining,Continental,1067
+634,Social,Yes,Yes,4.4,864,Indiranagar,Quick Bites,Burgers,1565
+635,KFC,No,No,4.5,222,Jayanagar,Delivery Only,South Indian,1079
+636,McDonald's,No,Yes,3.6,497,Koramangala,Casual Dining,Continental,396
+637,Pizza Hut,No,Yes,3.3,1068,Indiranagar,Café,North Indian,998
+638,Chai Point,Yes,No,4.6,186,HSR Layout,Delivery Only,Biryani,313
+639,McDonald's,Yes,No,4.5,294,Koramangala,Café,South Indian,545
+640,Barbeque Nation,No,No,3.8,227,BTM Layout,Quick Bites,Continental,1203
+641,Dominos,Yes,Yes,4.9,645,BTM Layout,Delivery Only,Desserts,211
+642,Paradise Biryani,Yes,Yes,3.7,1229,BTM Layout,Delivery Only,Fast Food,1042
+643,Chai Point,No,No,3.8,596,BTM Layout,Quick Bites,Continental,1203
+644,Empire Restaurant,Yes,Yes,4.0,1061,BTM Layout,Casual Dining,Desserts,550
+645,Chai Point,Yes,Yes,3.8,426,Koramangala,Delivery Only,Biryani,1629
+646,Social,No,Yes,4.8,715,Indiranagar,Café,Burgers,1374
+647,Empire Restaurant,Yes,Yes,3.9,62,Koramangala,Delivery Only,Fast Food,1011
+648,Dominos,No,Yes,3.3,1428,MG Road,Quick Bites,South Indian,1380
+649,Social,Yes,No,3.3,762,Whitefield,Café,Fast Food,1362
+650,McDonald's,No,No,3.5,692,HSR Layout,Café,Biryani,1182
+651,Truffles,No,No,3.6,1220,HSR Layout,Casual Dining,Biryani,1407
+652,Truffles,No,Yes,3.9,586,Koramangala,Quick Bites,Desserts,1461
+653,Pizza Hut,Yes,Yes,3.3,416,MG Road,Delivery Only,North Indian,280
+654,Barbeque Nation,Yes,No,4.1,1242,BTM Layout,Café,Fast Food,586
+655,Dominos,Yes,No,3.6,198,Whitefield,Casual Dining,Biryani,790
+656,Barbeque Nation,No,Yes,4.8,1186,Indiranagar,Casual Dining,Biryani,1544
+657,Truffles,No,Yes,3.9,130,Koramangala,Casual Dining,Burgers,678
+658,Social,No,Yes,4.9,248,Indiranagar,Café,Burgers,196
+659,Paradise Biryani,Yes,No,4.7,1121,Koramangala,Quick Bites,Biryani,424
+660,Barbeque Nation,No,No,4.4,850,Whitefield,Casual Dining,North Indian,1552
+661,Barbeque Nation,Yes,No,4.3,855,Jayanagar,Café,North Indian,1486
+662,McDonald's,Yes,No,3.7,1416,Koramangala,Quick Bites,Continental,988
+663,Barbeque Nation,Yes,Yes,3.6,1206,Jayanagar,Quick Bites,North Indian,1793
+664,Barbeque Nation,No,No,3.7,818,BTM Layout,Delivery Only,Desserts,1595
+665,Pizza Hut,Yes,No,4.4,96,Indiranagar,Delivery Only,Continental,255
+666,Paradise Biryani,No,Yes,4.7,999,MG Road,Delivery Only,Continental,686
+667,Barbeque Nation,No,Yes,4.6,1405,HSR Layout,Quick Bites,North Indian,1644
+668,Chai Point,Yes,Yes,3.4,100,BTM Layout,Quick Bites,Fast Food,521
+669,KFC,No,No,3.8,678,Jayanagar,Café,Continental,1208
+670,Pizza Hut,Yes,Yes,4.5,1296,HSR Layout,"Pub, Bar",South Indian,245
+671,Chai Point,No,Yes,4.7,560,Jayanagar,Casual Dining,Fast Food,1122
+672,Dominos,No,Yes,3.8,673,Whitefield,Quick Bites,South Indian,213
+673,Empire Restaurant,No,Yes,4.2,812,Whitefield,Café,Biryani,1295
+674,Barbeque Nation,No,No,3.6,1030,BTM Layout,Delivery Only,North Indian,198
+675,Paradise Biryani,No,No,4.7,1473,HSR Layout,Café,South Indian,1498
+676,KFC,No,Yes,4.9,1260,HSR Layout,"Pub, Bar",Fast Food,595
+677,McDonald's,Yes,No,3.7,631,Koramangala,Casual Dining,Continental,394
+678,Social,No,No,3.3,787,Koramangala,Casual Dining,Biryani,262
+679,KFC,Yes,No,4.3,1014,Jayanagar,Café,South Indian,1705
+680,Social,No,Yes,4.7,751,Jayanagar,Café,Continental,943
+681,Barbeque Nation,Yes,No,4.7,820,Indiranagar,Café,Continental,653
+682,Dominos,Yes,Yes,3.5,545,BTM Layout,"Pub, Bar",South Indian,274
+683,Chai Point,Yes,No,4.6,623,HSR Layout,"Pub, Bar",Biryani,1594
+684,Barbeque Nation,Yes,Yes,4.8,1455,Indiranagar,Quick Bites,Burgers,1297
+685,Barbeque Nation,No,No,3.3,973,Koramangala,Café,Continental,1750
+686,McDonald's,Yes,Yes,4.6,437,Indiranagar,"Pub, Bar",North Indian,897
+687,McDonald's,No,No,3.4,56,Whitefield,Quick Bites,Continental,460
+688,Empire Restaurant,Yes,No,3.7,674,Indiranagar,Quick Bites,Biryani,554
+689,Paradise Biryani,No,Yes,4.3,923,HSR Layout,"Pub, Bar",Desserts,324
+690,Barbeque Nation,Yes,No,3.4,1178,Jayanagar,Café,South Indian,965
+691,Dominos,No,No,4.6,1009,Indiranagar,Delivery Only,North Indian,335
+692,McDonald's,No,No,4.5,1455,HSR Layout,Quick Bites,Continental,1477
+693,Truffles,No,Yes,4.4,175,MG Road,Delivery Only,Continental,1433
+694,Paradise Biryani,Yes,No,3.5,528,Whitefield,Café,South Indian,1048
+695,Barbeque Nation,No,Yes,4.3,167,Whitefield,"Pub, Bar",Desserts,624
+696,Dominos,No,Yes,3.7,639,HSR Layout,Quick Bites,Burgers,809
+697,Chai Point,Yes,Yes,3.8,1418,Koramangala,Café,Fast Food,1461
+698,Dominos,Yes,No,4.1,1009,Jayanagar,Quick Bites,Continental,428
+699,Empire Restaurant,Yes,Yes,4.0,236,Jayanagar,Quick Bites,Burgers,1130
+700,Truffles,No,No,4.0,1448,BTM Layout,Quick Bites,Burgers,1186
+701,Pizza Hut,No,Yes,3.3,190,BTM Layout,Casual Dining,North Indian,1343
+702,KFC,Yes,Yes,4.7,767,HSR Layout,Casual Dining,Biryani,1167
+703,Truffles,No,No,3.9,1175,MG Road,Quick Bites,Biryani,1052
+704,Paradise Biryani,No,No,3.7,383,BTM Layout,Café,Desserts,510
+705,Paradise Biryani,No,No,3.9,763,Whitefield,"Pub, Bar",Continental,353
+706,Paradise Biryani,No,No,4.5,269,BTM Layout,Café,North Indian,1155
+707,Chai Point,No,No,3.7,397,Whitefield,Quick Bites,South Indian,1293
+708,Empire Restaurant,Yes,Yes,4.5,1285,Whitefield,Café,Continental,1603
+709,Social,Yes,No,4.2,1083,MG Road,Quick Bites,Burgers,1516
+710,Dominos,No,No,4.9,135,Indiranagar,"Pub, Bar",North Indian,1169
+711,Paradise Biryani,No,No,3.9,1469,MG Road,Casual Dining,Desserts,1698
+712,McDonald's,No,Yes,3.2,266,Koramangala,Café,Fast Food,1446
+713,KFC,Yes,Yes,4.4,544,Whitefield,Casual Dining,Burgers,1214
+714,Truffles,No,Yes,3.7,1164,MG Road,"Pub, Bar",Continental,654
+715,Social,Yes,Yes,4.5,118,Indiranagar,Café,South Indian,1443
+716,KFC,No,No,4.4,1085,MG Road,"Pub, Bar",Burgers,1373
+717,Dominos,Yes,Yes,3.7,694,Koramangala,Quick Bites,Continental,1735
+718,Social,No,No,4.6,1047,Jayanagar,Delivery Only,Fast Food,1681
+719,Paradise Biryani,No,Yes,3.4,637,Indiranagar,Delivery Only,Desserts,1405
+720,KFC,Yes,No,4.4,690,Koramangala,Café,Burgers,1081
+721,Truffles,No,Yes,4.5,632,Koramangala,Quick Bites,Fast Food,999
+722,Barbeque Nation,Yes,No,4.3,511,MG Road,Casual Dining,North Indian,1388
+723,Chai Point,Yes,No,3.8,401,HSR Layout,Casual Dining,Continental,1695
+724,Chai Point,No,Yes,4.7,143,BTM Layout,Casual Dining,South Indian,1069
+725,Dominos,No,Yes,4.4,1186,Jayanagar,Delivery Only,Burgers,1410
+726,McDonald's,Yes,Yes,4.8,495,Jayanagar,Casual Dining,Burgers,686
+727,Social,No,No,3.9,779,Indiranagar,"Pub, Bar",South Indian,932
+728,Social,No,No,3.8,755,Jayanagar,"Pub, Bar",Continental,1027
+729,Social,Yes,Yes,4.1,1489,MG Road,Café,Desserts,838
+730,Dominos,Yes,No,4.1,901,BTM Layout,"Pub, Bar",Desserts,712
+731,McDonald's,Yes,No,3.3,911,HSR Layout,Casual Dining,Fast Food,1274
+732,Barbeque Nation,Yes,Yes,4.0,655,BTM Layout,Café,South Indian,1693
+733,Social,Yes,No,4.6,1375,MG Road,Casual Dining,Continental,1633
+734,Chai Point,Yes,Yes,4.7,256,Jayanagar,Casual Dining,Fast Food,592
+735,Pizza Hut,No,Yes,4.1,1456,MG Road,Café,South Indian,902
+736,Barbeque Nation,Yes,No,4.2,1071,Whitefield,"Pub, Bar",Burgers,1630
+737,Truffles,No,No,3.4,1197,Indiranagar,Quick Bites,Fast Food,194
+738,KFC,Yes,Yes,3.4,58,Whitefield,Delivery Only,Burgers,910
+739,McDonald's,No,Yes,4.7,273,BTM Layout,Delivery Only,Biryani,241
+740,KFC,Yes,No,4.3,604,BTM Layout,Casual Dining,Biryani,274
+741,Empire Restaurant,No,No,4.0,1336,Indiranagar,Casual Dining,Fast Food,1547
+742,Barbeque Nation,No,Yes,4.0,406,BTM Layout,Casual Dining,Fast Food,1223
+743,McDonald's,No,Yes,3.5,1173,Whitefield,Café,Desserts,1724
+744,Truffles,No,No,3.3,1029,Jayanagar,"Pub, Bar",Biryani,1797
+745,McDonald's,Yes,Yes,4.2,338,Koramangala,Quick Bites,North Indian,960
+746,Truffles,No,No,4.2,666,HSR Layout,Delivery Only,Burgers,936
+747,Chai Point,Yes,Yes,4.5,1067,Whitefield,Quick Bites,Burgers,1685
+748,Chai Point,Yes,No,4.6,1213,BTM Layout,Casual Dining,North Indian,744
+749,Empire Restaurant,Yes,Yes,3.8,345,Indiranagar,Café,Burgers,1158
+750,Dominos,No,Yes,4.1,836,Jayanagar,Quick Bites,Desserts,457
+751,KFC,Yes,No,4.7,593,BTM Layout,Quick Bites,Biryani,668
+752,Chai Point,Yes,No,4.4,942,MG Road,Café,Continental,1443
+753,Empire Restaurant,No,Yes,3.9,1486,HSR Layout,Quick Bites,Fast Food,671
+754,Chai Point,No,Yes,3.9,846,HSR Layout,"Pub, Bar",Biryani,529
+755,KFC,Yes,No,3.3,206,MG Road,Casual Dining,South Indian,613
+756,Social,No,No,4.2,694,Whitefield,Delivery Only,South Indian,508
+757,Chai Point,Yes,Yes,4.5,1286,Indiranagar,Café,South Indian,486
+758,KFC,No,No,4.5,972,MG Road,Casual Dining,Burgers,1705
+759,Dominos,No,No,3.3,410,HSR Layout,Casual Dining,Burgers,394
+760,Chai Point,No,No,3.8,711,HSR Layout,"Pub, Bar",Biryani,802
+761,Dominos,No,No,4.6,1371,MG Road,"Pub, Bar",Desserts,322
+762,Social,No,No,3.4,434,Indiranagar,Casual Dining,Burgers,813
+763,Pizza Hut,Yes,Yes,3.3,638,HSR Layout,"Pub, Bar",North Indian,417
+764,Pizza Hut,Yes,No,3.3,1254,BTM Layout,Café,Fast Food,1032
+765,Truffles,No,No,3.2,25,Indiranagar,Delivery Only,Burgers,1696
+766,Truffles,Yes,Yes,3.5,126,Indiranagar,Quick Bites,Fast Food,1606
+767,Paradise Biryani,No,Yes,4.9,218,Jayanagar,Delivery Only,Desserts,1284
+768,Social,Yes,No,4.9,649,MG Road,Casual Dining,North Indian,434
+769,Dominos,No,No,3.7,451,BTM Layout,Casual Dining,Continental,1561
+770,Empire Restaurant,No,No,4.1,400,Koramangala,Café,Desserts,647
+771,Social,No,Yes,4.3,1292,Koramangala,Café,Continental,1619
+772,Pizza Hut,No,No,3.5,803,Koramangala,Café,Fast Food,974
+773,McDonald's,Yes,No,3.9,423,Indiranagar,Quick Bites,South Indian,779
+774,Pizza Hut,No,Yes,4.4,700,MG Road,Casual Dining,North Indian,1412
+775,Social,No,Yes,4.1,506,Whitefield,Quick Bites,Burgers,1073
+776,Pizza Hut,Yes,No,4.9,705,Jayanagar,Quick Bites,Continental,1590
+777,McDonald's,No,Yes,4.9,1122,BTM Layout,Casual Dining,Continental,1636
+778,Pizza Hut,Yes,No,4.3,595,Jayanagar,Quick Bites,South Indian,902
+779,Chai Point,No,No,4.7,1485,Whitefield,Delivery Only,Continental,1188
+780,McDonald's,No,Yes,3.8,251,MG Road,Casual Dining,Continental,1215
+781,Barbeque Nation,No,Yes,4.2,1046,Indiranagar,Quick Bites,Burgers,1603
+782,Empire Restaurant,Yes,Yes,3.4,254,Indiranagar,Casual Dining,Biryani,413
+783,KFC,Yes,Yes,3.8,561,HSR Layout,Casual Dining,Fast Food,951
+784,Chai Point,No,No,3.7,720,Koramangala,Café,Biryani,1496
+785,Dominos,No,Yes,3.6,595,Jayanagar,Café,Fast Food,317
+786,Paradise Biryani,Yes,No,4.0,1486,Koramangala,Quick Bites,Biryani,1137
+787,Barbeque Nation,Yes,Yes,4.4,1163,Whitefield,Delivery Only,South Indian,857
+788,McDonald's,Yes,Yes,4.4,725,Jayanagar,Café,Continental,537
+789,McDonald's,Yes,No,4.2,1375,Koramangala,"Pub, Bar",Continental,915
+790,Truffles,Yes,No,3.8,385,Whitefield,"Pub, Bar",Burgers,798
+791,Dominos,No,Yes,4.9,1209,Indiranagar,Casual Dining,Continental,1465
+792,Social,Yes,No,4.2,994,BTM Layout,Quick Bites,Biryani,1664
+793,KFC,Yes,No,3.6,1258,BTM Layout,Casual Dining,Burgers,1735
+794,Chai Point,No,Yes,4.2,934,BTM Layout,Quick Bites,Fast Food,1227
+795,Pizza Hut,Yes,Yes,3.5,103,BTM Layout,Quick Bites,Fast Food,1551
+796,Chai Point,No,No,4.9,978,BTM Layout,Delivery Only,South Indian,1260
+797,Pizza Hut,No,No,4.4,248,Koramangala,"Pub, Bar",Fast Food,575
+798,KFC,No,No,4.0,1225,BTM Layout,Casual Dining,Continental,783
+799,Pizza Hut,No,Yes,4.0,645,BTM Layout,Café,Desserts,514
+800,Empire Restaurant,Yes,No,4.5,357,Indiranagar,"Pub, Bar",Desserts,667
+801,Truffles,Yes,No,4.9,1057,Koramangala,Quick Bites,North Indian,1724
+802,McDonald's,No,No,4.7,1456,Whitefield,Quick Bites,Continental,1172
+803,Paradise Biryani,Yes,Yes,3.4,1369,Whitefield,"Pub, Bar",North Indian,1103
+804,Dominos,Yes,No,3.3,165,Jayanagar,"Pub, Bar",Fast Food,446
+805,Truffles,No,Yes,3.9,43,MG Road,Casual Dining,North Indian,1296
+806,Paradise Biryani,Yes,No,3.8,436,Indiranagar,Casual Dining,North Indian,1799
+807,Truffles,Yes,Yes,3.2,1452,HSR Layout,Delivery Only,Fast Food,1489
+808,McDonald's,Yes,Yes,4.2,1441,Koramangala,Casual Dining,Fast Food,493
+809,Chai Point,No,Yes,3.3,1324,Indiranagar,Quick Bites,South Indian,750
+810,Dominos,Yes,Yes,3.5,474,Whitefield,Casual Dining,Desserts,179
+811,KFC,Yes,Yes,4.4,948,MG Road,"Pub, Bar",Burgers,922
+812,Truffles,Yes,Yes,4.1,839,HSR Layout,Café,Biryani,500
+813,McDonald's,No,Yes,4.2,1050,Koramangala,Quick Bites,Burgers,1646
+814,KFC,No,Yes,3.9,159,Indiranagar,Quick Bites,Continental,219
+815,Truffles,No,No,4.5,424,Koramangala,Café,Desserts,1616
+816,Empire Restaurant,No,No,3.4,307,Koramangala,Casual Dining,Biryani,1743
+817,Chai Point,Yes,Yes,4.5,49,MG Road,"Pub, Bar",Burgers,554
+818,McDonald's,No,No,4.6,60,BTM Layout,Casual Dining,North Indian,367
+819,Chai Point,No,No,4.5,905,Indiranagar,Café,Continental,562
+820,KFC,No,No,3.4,1423,BTM Layout,Café,North Indian,1458
+821,Chai Point,Yes,Yes,4.1,38,Whitefield,Quick Bites,Continental,481
+822,Empire Restaurant,Yes,No,4.7,182,MG Road,Delivery Only,Burgers,464
+823,Social,Yes,Yes,4.5,1303,Jayanagar,Café,Fast Food,336
+824,Barbeque Nation,Yes,Yes,3.7,512,HSR Layout,Quick Bites,Burgers,1228
+825,Barbeque Nation,No,No,4.0,564,Whitefield,"Pub, Bar",Fast Food,542
+826,KFC,No,Yes,4.0,1226,Koramangala,Delivery Only,South Indian,1626
+827,Paradise Biryani,Yes,Yes,4.4,283,Whitefield,Café,Fast Food,1572
+828,Truffles,Yes,No,3.3,1424,HSR Layout,Delivery Only,Biryani,365
+829,KFC,No,No,3.4,339,Koramangala,Casual Dining,Biryani,1319
+830,Empire Restaurant,Yes,No,3.7,1369,Indiranagar,Café,Biryani,1105
+831,Chai Point,No,No,4.4,374,Whitefield,"Pub, Bar",Biryani,192
+832,Chai Point,Yes,No,3.8,434,HSR Layout,Quick Bites,North Indian,1481
+833,Truffles,No,Yes,3.9,829,Indiranagar,Quick Bites,Biryani,337
+834,Paradise Biryani,No,No,3.9,620,HSR Layout,Delivery Only,South Indian,1633
+835,Truffles,Yes,No,3.6,702,MG Road,Delivery Only,Desserts,1093
+836,Barbeque Nation,No,Yes,3.5,158,HSR Layout,Quick Bites,Burgers,1350
+837,Empire Restaurant,Yes,No,3.7,697,HSR Layout,Café,Desserts,865
+838,Social,No,Yes,3.4,852,MG Road,Delivery Only,Biryani,799
+839,Dominos,No,Yes,4.0,956,Whitefield,"Pub, Bar",North Indian,773
+840,Barbeque Nation,Yes,No,3.9,811,Whitefield,"Pub, Bar",Fast Food,293
+841,McDonald's,No,Yes,4.1,1342,Indiranagar,"Pub, Bar",Burgers,1535
+842,Empire Restaurant,Yes,No,4.7,1253,HSR Layout,"Pub, Bar",Burgers,1179
+843,Pizza Hut,Yes,No,3.7,442,HSR Layout,Café,North Indian,604
+844,Pizza Hut,No,No,3.8,287,HSR Layout,"Pub, Bar",Continental,1081
+845,Dominos,Yes,No,3.9,1055,MG Road,Quick Bites,Continental,1697
+846,Paradise Biryani,Yes,Yes,3.7,1364,Indiranagar,"Pub, Bar",Biryani,1239
+847,Pizza Hut,Yes,Yes,3.3,403,Jayanagar,"Pub, Bar",Continental,1338
+848,Social,No,Yes,3.9,40,BTM Layout,Café,Fast Food,384
+849,Social,Yes,No,3.4,382,BTM Layout,"Pub, Bar",Burgers,359
+850,Social,Yes,No,3.9,1411,Indiranagar,Café,South Indian,1192
+851,Social,No,No,3.7,695,Jayanagar,Café,Desserts,1660
+852,Chai Point,Yes,No,4.1,47,Koramangala,Delivery Only,Desserts,1091
+853,Paradise Biryani,Yes,No,4.5,832,HSR Layout,"Pub, Bar",Biryani,566
+854,McDonald's,No,No,4.6,782,Koramangala,Quick Bites,South Indian,804
+855,Pizza Hut,No,No,4.5,435,Whitefield,Quick Bites,Burgers,1015
+856,Empire Restaurant,Yes,No,4.7,1211,HSR Layout,Delivery Only,Fast Food,536
+857,McDonald's,No,No,4.8,1339,Jayanagar,Café,Biryani,1762
+858,Paradise Biryani,No,No,4.4,707,HSR Layout,"Pub, Bar",Desserts,1361
+859,Truffles,Yes,Yes,3.4,530,Jayanagar,"Pub, Bar",Desserts,1296
+860,Social,Yes,Yes,4.7,981,Indiranagar,Quick Bites,South Indian,1441
+861,Barbeque Nation,No,Yes,4.1,1321,HSR Layout,"Pub, Bar",South Indian,275
+862,Truffles,No,Yes,3.7,1053,Whitefield,Casual Dining,Biryani,657
+863,KFC,Yes,Yes,3.4,219,HSR Layout,Casual Dining,Desserts,1533
+864,Chai Point,No,Yes,3.9,734,Indiranagar,Casual Dining,North Indian,166
+865,Pizza Hut,No,No,4.0,1482,HSR Layout,"Pub, Bar",South Indian,1773
+866,Social,No,Yes,4.9,874,HSR Layout,"Pub, Bar",North Indian,693
+867,Truffles,No,Yes,4.0,489,Whitefield,Delivery Only,Fast Food,923
+868,Social,No,No,3.6,1336,Whitefield,"Pub, Bar",North Indian,602
+869,Empire Restaurant,Yes,No,4.2,1484,Indiranagar,Café,South Indian,1737
+870,Truffles,Yes,Yes,4.9,60,Whitefield,Delivery Only,North Indian,1498
+871,Paradise Biryani,Yes,Yes,3.7,146,BTM Layout,"Pub, Bar",Burgers,313
+872,Social,Yes,No,3.4,389,Whitefield,Café,Fast Food,1691
+873,Social,Yes,Yes,3.5,159,HSR Layout,Quick Bites,North Indian,413
+874,Paradise Biryani,Yes,No,4.8,1367,HSR Layout,"Pub, Bar",Biryani,907
+875,McDonald's,Yes,No,4.8,756,Koramangala,"Pub, Bar",Biryani,1462
+876,Chai Point,No,No,4.6,102,Koramangala,Quick Bites,Continental,916
+877,Paradise Biryani,No,No,3.5,261,Indiranagar,"Pub, Bar",Burgers,522
+878,Truffles,Yes,No,3.8,1459,Koramangala,Café,South Indian,1774
+879,Chai Point,Yes,No,4.3,164,BTM Layout,Casual Dining,Burgers,995
+880,Barbeque Nation,Yes,No,4.5,285,MG Road,Café,Desserts,1089
+881,Paradise Biryani,Yes,No,4.2,938,BTM Layout,Quick Bites,Biryani,157
+882,Empire Restaurant,Yes,No,4.6,676,Indiranagar,Casual Dining,Burgers,499
+883,Barbeque Nation,No,Yes,4.4,1471,Whitefield,Casual Dining,North Indian,313
+884,Empire Restaurant,Yes,No,4.3,709,BTM Layout,"Pub, Bar",Continental,1187
+885,Paradise Biryani,No,Yes,3.9,1152,BTM Layout,Café,Biryani,1489
+886,Dominos,Yes,Yes,4.3,579,HSR Layout,"Pub, Bar",Burgers,506
+887,Social,Yes,No,4.3,259,MG Road,"Pub, Bar",North Indian,1583
+888,Empire Restaurant,No,No,3.8,1343,Jayanagar,Delivery Only,Burgers,754
+889,Truffles,No,Yes,4.0,1001,BTM Layout,Delivery Only,Burgers,1160
+890,KFC,No,Yes,3.6,1258,MG Road,"Pub, Bar",Fast Food,1798
+891,Social,No,Yes,4.4,1287,MG Road,Café,Burgers,306
+892,Social,No,Yes,4.5,503,Koramangala,Delivery Only,Burgers,513
+893,Social,No,Yes,3.5,1115,Whitefield,"Pub, Bar",Fast Food,897
+894,KFC,Yes,No,4.7,593,Indiranagar,Quick Bites,Burgers,323
+895,Dominos,No,Yes,4.2,1305,Indiranagar,Café,Burgers,773
+896,Dominos,Yes,No,3.9,1251,BTM Layout,Café,Desserts,1100
+897,Chai Point,Yes,Yes,3.3,1185,MG Road,Casual Dining,North Indian,703
+898,Barbeque Nation,No,No,3.6,1365,Koramangala,Casual Dining,Continental,1010
+899,Dominos,Yes,Yes,4.1,303,HSR Layout,Quick Bites,Desserts,732
+900,Truffles,Yes,No,3.5,603,BTM Layout,Quick Bites,South Indian,393
+901,Social,No,No,3.3,1243,Indiranagar,Casual Dining,Fast Food,1517
+902,Pizza Hut,Yes,No,4.1,1176,HSR Layout,"Pub, Bar",Desserts,333
+903,Dominos,Yes,No,4.0,265,BTM Layout,Delivery Only,South Indian,1080
+904,Pizza Hut,No,Yes,4.5,1071,Jayanagar,Quick Bites,North Indian,683
+905,Paradise Biryani,Yes,No,4.9,1115,MG Road,"Pub, Bar",Desserts,1552
+906,Social,No,No,3.2,673,HSR Layout,"Pub, Bar",Continental,1279
+907,Dominos,No,Yes,3.4,591,HSR Layout,"Pub, Bar",South Indian,1581
+908,Barbeque Nation,No,No,4.2,1113,Indiranagar,Café,Fast Food,1189
+909,Paradise Biryani,Yes,No,3.4,1345,HSR Layout,Café,South Indian,1243
+910,Chai Point,Yes,Yes,4.2,557,Jayanagar,Delivery Only,South Indian,990
+911,Social,No,No,4.9,222,Indiranagar,Delivery Only,Continental,1420
+912,KFC,Yes,No,4.2,853,Whitefield,"Pub, Bar",South Indian,1012
+913,Chai Point,No,No,3.6,1351,Whitefield,"Pub, Bar",Burgers,1055
+914,Truffles,Yes,No,4.5,820,BTM Layout,Delivery Only,Fast Food,470
+915,Paradise Biryani,No,No,3.4,606,Koramangala,"Pub, Bar",Burgers,522
+916,Empire Restaurant,No,Yes,4.8,302,Koramangala,Casual Dining,Burgers,781
+917,KFC,No,No,4.4,222,HSR Layout,Café,South Indian,932
+918,Truffles,Yes,Yes,3.6,1239,Koramangala,Casual Dining,Fast Food,1423
+919,Chai Point,No,No,3.4,1153,Jayanagar,Café,Biryani,897
+920,Social,No,No,4.2,903,MG Road,Casual Dining,Desserts,1224
+921,Truffles,Yes,No,4.2,657,Jayanagar,"Pub, Bar",Burgers,1379
+922,Chai Point,Yes,No,4.4,1365,Koramangala,"Pub, Bar",South Indian,767
+923,McDonald's,No,Yes,3.3,1413,HSR Layout,Quick Bites,Fast Food,944
+924,Chai Point,No,No,4.1,1192,Whitefield,Casual Dining,Burgers,889
+925,Truffles,Yes,Yes,4.0,1483,MG Road,Delivery Only,Continental,1221
+926,Truffles,No,Yes,3.9,112,MG Road,Café,Continental,766
+927,McDonald's,No,No,3.7,1267,BTM Layout,Café,North Indian,1407
+928,Chai Point,Yes,Yes,3.6,1067,BTM Layout,Café,Fast Food,693
+929,Empire Restaurant,Yes,Yes,3.9,936,HSR Layout,"Pub, Bar",Fast Food,466
+930,Paradise Biryani,Yes,No,4.2,1339,BTM Layout,Casual Dining,Fast Food,1374
+931,Chai Point,No,Yes,4.6,1028,Whitefield,"Pub, Bar",Continental,1606
+932,McDonald's,Yes,No,3.3,1057,Whitefield,Casual Dining,Fast Food,326
+933,Truffles,Yes,No,4.5,1146,Jayanagar,Casual Dining,Burgers,884
+934,Empire Restaurant,Yes,Yes,4.4,935,Indiranagar,Café,Continental,1555
+935,Pizza Hut,No,Yes,3.5,761,HSR Layout,Casual Dining,Continental,1223
+936,Barbeque Nation,Yes,Yes,4.1,49,HSR Layout,Café,Biryani,1541
+937,Social,No,No,4.0,1409,Whitefield,Café,Burgers,685
+938,KFC,No,No,3.9,799,BTM Layout,Casual Dining,Continental,1078
+939,Dominos,No,No,3.5,639,Koramangala,Casual Dining,South Indian,1616
+940,Truffles,Yes,No,3.8,587,Koramangala,Café,Fast Food,1586
+941,Chai Point,No,Yes,4.8,1095,Whitefield,Café,Biryani,1150
+942,Pizza Hut,Yes,Yes,3.8,848,HSR Layout,Quick Bites,Biryani,256
+943,Truffles,Yes,No,3.6,884,Jayanagar,Café,Continental,706
+944,Pizza Hut,Yes,No,4.8,149,Jayanagar,Café,South Indian,721
+945,Barbeque Nation,Yes,No,3.6,1288,MG Road,Delivery Only,North Indian,1629
+946,Chai Point,No,Yes,3.3,1453,Indiranagar,Café,South Indian,721
+947,Barbeque Nation,Yes,No,4.9,977,Koramangala,Quick Bites,Continental,931
+948,Truffles,Yes,Yes,4.5,324,Indiranagar,Delivery Only,Fast Food,406
+949,Dominos,Yes,No,3.9,51,Koramangala,Delivery Only,North Indian,931
+950,KFC,Yes,No,4.3,209,MG Road,Delivery Only,Desserts,1504
+951,Barbeque Nation,No,No,3.5,498,BTM Layout,Café,Continental,1075
+952,Barbeque Nation,No,Yes,3.7,1194,Indiranagar,"Pub, Bar",South Indian,525
+953,Chai Point,No,Yes,4.6,242,Whitefield,"Pub, Bar",Biryani,1460
+954,Paradise Biryani,Yes,Yes,4.6,151,Whitefield,Casual Dining,Desserts,536
+955,Paradise Biryani,Yes,Yes,4.5,1067,Whitefield,Café,Burgers,1493
+956,McDonald's,Yes,Yes,3.9,1421,Indiranagar,Café,Desserts,896
+957,KFC,Yes,Yes,4.7,508,HSR Layout,Café,South Indian,1422
+958,Barbeque Nation,Yes,No,4.6,1173,Koramangala,Delivery Only,Fast Food,631
+959,Dominos,Yes,No,4.1,309,Jayanagar,Quick Bites,Continental,1524
+960,Barbeque Nation,No,Yes,4.6,861,BTM Layout,Casual Dining,Biryani,825
+961,Social,No,No,4.4,440,HSR Layout,Quick Bites,Continental,1155
+962,Pizza Hut,Yes,Yes,4.8,1307,HSR Layout,Quick Bites,Fast Food,1176
+963,KFC,Yes,Yes,3.7,730,Indiranagar,"Pub, Bar",Biryani,1067
+964,KFC,Yes,Yes,3.5,612,BTM Layout,Casual Dining,Burgers,1084
+965,Dominos,No,No,3.8,601,Whitefield,Quick Bites,Fast Food,1170
+966,Chai Point,No,No,3.4,1477,Indiranagar,Quick Bites,Burgers,1222
+967,Chai Point,Yes,No,4.4,1242,Indiranagar,Delivery Only,Desserts,319
+968,Chai Point,Yes,Yes,4.0,669,Jayanagar,Casual Dining,North Indian,659
+969,Truffles,No,Yes,3.9,884,BTM Layout,"Pub, Bar",South Indian,717
+970,KFC,Yes,No,3.6,911,Whitefield,"Pub, Bar",Continental,1048
+971,Chai Point,No,No,3.6,1286,Indiranagar,Delivery Only,Biryani,273
+972,KFC,No,No,4.8,1316,Whitefield,Delivery Only,North Indian,174
+973,Truffles,Yes,Yes,3.2,1430,Indiranagar,Delivery Only,Continental,275
+974,Dominos,Yes,Yes,3.6,1106,Jayanagar,Café,Burgers,1009
+975,Truffles,No,Yes,4.8,1060,BTM Layout,Quick Bites,Burgers,965
+976,Paradise Biryani,No,No,3.5,683,HSR Layout,"Pub, Bar",North Indian,1623
+977,Pizza Hut,Yes,Yes,3.2,981,Whitefield,"Pub, Bar",Desserts,717
+978,Empire Restaurant,Yes,No,3.8,606,Indiranagar,Delivery Only,Fast Food,961
+979,McDonald's,No,No,4.7,517,Indiranagar,"Pub, Bar",Biryani,248
+980,McDonald's,Yes,No,4.3,1050,Koramangala,Casual Dining,Desserts,1618
+981,Barbeque Nation,No,No,3.8,1019,Koramangala,Quick Bites,Fast Food,464
+982,Social,Yes,No,4.6,1373,BTM Layout,Delivery Only,Biryani,1496
+983,Pizza Hut,No,No,4.0,666,Koramangala,"Pub, Bar",Desserts,887
+984,Paradise Biryani,Yes,No,4.6,107,BTM Layout,Delivery Only,Burgers,497
+985,McDonald's,No,No,3.5,653,Koramangala,Delivery Only,North Indian,860
+986,Empire Restaurant,No,No,4.1,675,Indiranagar,Delivery Only,Continental,299
+987,McDonald's,Yes,Yes,4.0,1400,Whitefield,Casual Dining,South Indian,1169
+988,KFC,Yes,No,3.3,979,Koramangala,Café,Continental,791
+989,McDonald's,No,No,4.5,660,HSR Layout,Delivery Only,Fast Food,821
+990,KFC,No,No,4.2,83,Koramangala,"Pub, Bar",Fast Food,512
+991,Chai Point,Yes,Yes,3.5,177,HSR Layout,Delivery Only,Biryani,1510
+992,Paradise Biryani,Yes,Yes,4.8,1000,Jayanagar,"Pub, Bar",South Indian,334
+993,Paradise Biryani,Yes,No,4.8,1134,BTM Layout,Delivery Only,Fast Food,625
+994,Paradise Biryani,No,No,4.4,433,BTM Layout,Café,Fast Food,1472
+995,KFC,Yes,Yes,4.1,738,MG Road,"Pub, Bar",Biryani,1500
+996,Empire Restaurant,Yes,No,3.7,75,BTM Layout,Quick Bites,Desserts,1426
+997,Dominos,No,Yes,3.3,1075,Indiranagar,Delivery Only,North Indian,1594
+998,KFC,No,No,3.5,871,Jayanagar,Delivery Only,Desserts,279
+999,Chai Point,Yes,No,3.3,302,Whitefield,Casual Dining,Burgers,1682
+1000,Empire Restaurant,Yes,No,4.1,397,Koramangala,Quick Bites,Continental,989
+1001,Barbeque Nation,No,Yes,3.6,1398,HSR Layout,Casual Dining,Desserts,1384
+1002,McDonald's,No,Yes,4.2,1179,Koramangala,Café,Burgers,632
+1003,Empire Restaurant,No,No,3.6,941,Jayanagar,Casual Dining,Desserts,854
+1004,Truffles,No,No,3.8,805,BTM Layout,Café,Desserts,1533
+1005,Truffles,Yes,Yes,3.5,146,MG Road,Quick Bites,South Indian,1070
+1006,Paradise Biryani,Yes,No,3.9,211,MG Road,Delivery Only,North Indian,534
+1007,Barbeque Nation,Yes,No,4.2,198,Koramangala,Quick Bites,South Indian,1321
+1008,Barbeque Nation,No,No,3.9,67,BTM Layout,"Pub, Bar",South Indian,921
+1009,Truffles,Yes,No,4.4,273,BTM Layout,Delivery Only,South Indian,280
+1010,Empire Restaurant,No,Yes,3.7,1493,MG Road,Delivery Only,South Indian,1203
+1011,Truffles,No,Yes,4.4,1481,Jayanagar,Casual Dining,Desserts,1118
+1012,KFC,No,Yes,3.4,180,BTM Layout,Delivery Only,Continental,782
+1013,Empire Restaurant,No,Yes,4.2,412,Whitefield,"Pub, Bar",Burgers,1292
+1014,McDonald's,Yes,No,3.7,1434,Whitefield,Quick Bites,Biryani,387
+1015,KFC,No,No,3.6,604,HSR Layout,Casual Dining,Continental,1750
+1016,Dominos,No,Yes,4.8,327,HSR Layout,Casual Dining,South Indian,1367
+1017,Paradise Biryani,No,Yes,4.5,962,MG Road,Quick Bites,South Indian,1510
+1018,Social,No,No,3.6,582,BTM Layout,Café,South Indian,1476
+1019,Paradise Biryani,No,Yes,3.6,1419,Koramangala,Café,Biryani,1444
+1020,Empire Restaurant,No,No,3.2,1255,Whitefield,"Pub, Bar",North Indian,834
+1021,Empire Restaurant,Yes,Yes,4.4,323,Indiranagar,Quick Bites,Biryani,169
+1022,Truffles,No,No,4.8,359,Jayanagar,"Pub, Bar",North Indian,193
+1023,Barbeque Nation,Yes,Yes,4.3,1206,Whitefield,Quick Bites,Burgers,1307
+1024,McDonald's,No,No,3.9,94,MG Road,"Pub, Bar",Desserts,1701
+1025,Pizza Hut,No,No,3.9,752,MG Road,"Pub, Bar",North Indian,632
+1026,KFC,Yes,No,4.6,381,Koramangala,Casual Dining,Continental,249
+1027,Paradise Biryani,Yes,No,3.5,1188,HSR Layout,Café,Biryani,542
+1028,Empire Restaurant,No,No,3.2,104,HSR Layout,Casual Dining,Desserts,231
+1029,Paradise Biryani,Yes,No,3.3,25,Whitefield,Quick Bites,Biryani,1605
+1030,Empire Restaurant,Yes,Yes,3.9,1386,Indiranagar,Quick Bites,Continental,1330
+1031,Truffles,Yes,Yes,4.6,483,Indiranagar,Delivery Only,Fast Food,1698
+1032,Truffles,No,No,4.2,761,Indiranagar,Café,North Indian,275
+1033,Chai Point,No,No,3.7,1489,HSR Layout,Quick Bites,Fast Food,338
+1034,Dominos,Yes,No,4.3,266,BTM Layout,"Pub, Bar",Biryani,1066
+1035,Paradise Biryani,Yes,No,3.4,670,BTM Layout,Café,Continental,1397
+1036,Barbeque Nation,Yes,No,3.4,143,Whitefield,Quick Bites,North Indian,1604
+1037,Chai Point,Yes,No,3.8,76,BTM Layout,Delivery Only,Burgers,822
+1038,Barbeque Nation,Yes,Yes,4.8,678,BTM Layout,Café,North Indian,1282
+1039,Social,Yes,Yes,4.9,1285,HSR Layout,Casual Dining,Fast Food,519
+1040,McDonald's,No,No,3.7,612,Jayanagar,Casual Dining,Continental,387
+1041,Barbeque Nation,Yes,Yes,3.3,778,Koramangala,Delivery Only,Fast Food,700
+1042,Empire Restaurant,No,No,4.8,367,Whitefield,Quick Bites,Desserts,1363
+1043,McDonald's,No,Yes,4.4,1225,MG Road,Quick Bites,North Indian,681
+1044,Truffles,Yes,Yes,4.0,1189,Indiranagar,Quick Bites,South Indian,1710
+1045,McDonald's,Yes,Yes,4.0,1266,Whitefield,Delivery Only,Fast Food,1049
+1046,Dominos,No,No,3.9,1205,Whitefield,Quick Bites,Fast Food,835
+1047,Paradise Biryani,Yes,Yes,3.7,799,Koramangala,"Pub, Bar",Burgers,661
+1048,Pizza Hut,No,No,3.7,1220,HSR Layout,"Pub, Bar",North Indian,1381
+1049,Social,Yes,Yes,4.6,1235,HSR Layout,Café,South Indian,501
+1050,Chai Point,Yes,No,3.5,556,Indiranagar,Delivery Only,Desserts,1536
+1051,Empire Restaurant,Yes,No,3.6,28,Whitefield,Casual Dining,South Indian,941
+1052,Barbeque Nation,Yes,No,4.7,1015,Whitefield,Delivery Only,Fast Food,491
+1053,KFC,No,No,4.1,1331,Jayanagar,Delivery Only,South Indian,295
+1054,KFC,No,No,3.8,356,HSR Layout,Café,Desserts,870
+1055,McDonald's,Yes,No,3.6,668,Koramangala,Quick Bites,Biryani,491
+1056,Pizza Hut,No,No,3.3,298,HSR Layout,"Pub, Bar",South Indian,1530
+1057,Truffles,Yes,No,4.2,206,MG Road,Café,Biryani,704
+1058,KFC,No,No,3.7,641,Koramangala,Café,Desserts,916
+1059,KFC,No,Yes,4.2,669,BTM Layout,Casual Dining,Fast Food,880
+1060,Dominos,No,Yes,4.7,821,HSR Layout,Delivery Only,Desserts,199
+1061,KFC,No,No,4.4,739,HSR Layout,"Pub, Bar",Fast Food,1700
+1062,Empire Restaurant,Yes,No,4.7,1105,HSR Layout,Delivery Only,South Indian,1332
+1063,McDonald's,Yes,Yes,4.2,1152,Whitefield,"Pub, Bar",Burgers,1019
+1064,Dominos,Yes,Yes,3.4,728,Whitefield,"Pub, Bar",Burgers,848
+1065,Pizza Hut,Yes,No,4.9,1071,Indiranagar,Café,Fast Food,797
+1066,Empire Restaurant,Yes,No,3.9,1237,Koramangala,Quick Bites,Biryani,784
+1067,Pizza Hut,Yes,No,4.2,74,Koramangala,Quick Bites,Fast Food,416
+1068,Paradise Biryani,Yes,No,4.7,952,Indiranagar,Quick Bites,North Indian,1727
+1069,McDonald's,No,No,3.5,1015,Koramangala,Casual Dining,North Indian,670
+1070,KFC,Yes,Yes,3.5,808,BTM Layout,Café,South Indian,983
+1071,KFC,No,No,4.4,1140,Koramangala,Quick Bites,Burgers,1042
+1072,Pizza Hut,No,No,3.5,111,MG Road,Café,Fast Food,1672
+1073,Social,No,No,4.4,1022,Jayanagar,Casual Dining,Fast Food,440
+1074,Pizza Hut,No,Yes,4.4,725,Jayanagar,Café,Biryani,736
+1075,Pizza Hut,No,Yes,3.7,658,Koramangala,Delivery Only,Continental,1483
+1076,Social,No,Yes,4.0,574,Whitefield,Quick Bites,Fast Food,1695
+1077,Dominos,No,Yes,4.8,135,HSR Layout,Delivery Only,Desserts,973
+1078,Paradise Biryani,Yes,Yes,4.7,160,Jayanagar,Casual Dining,North Indian,385
+1079,Social,Yes,No,3.4,1289,Whitefield,"Pub, Bar",Continental,629
+1080,Pizza Hut,No,No,3.8,749,Jayanagar,Delivery Only,Continental,1659
+1081,Social,Yes,Yes,3.9,56,Koramangala,Quick Bites,Continental,1597
+1082,Empire Restaurant,Yes,No,4.5,1134,Whitefield,Café,Biryani,890
+1083,Pizza Hut,No,Yes,4.6,416,Jayanagar,"Pub, Bar",Continental,1603
+1084,Social,Yes,Yes,4.5,249,HSR Layout,Delivery Only,Biryani,1700
+1085,Barbeque Nation,No,No,4.4,225,BTM Layout,Café,South Indian,720
+1086,Dominos,Yes,Yes,4.4,828,Jayanagar,Delivery Only,South Indian,212
+1087,Paradise Biryani,Yes,No,3.8,300,Koramangala,Quick Bites,South Indian,273
+1088,KFC,No,Yes,4.4,398,Jayanagar,"Pub, Bar",Biryani,1083
+1089,Paradise Biryani,Yes,No,3.9,1452,Koramangala,Quick Bites,Burgers,474
+1090,Dominos,Yes,No,3.6,1372,Whitefield,Casual Dining,South Indian,762
+1091,Chai Point,Yes,No,4.9,927,Koramangala,Quick Bites,Biryani,727
+1092,Empire Restaurant,Yes,Yes,4.0,764,BTM Layout,Quick Bites,North Indian,363
+1093,Barbeque Nation,No,Yes,3.9,465,BTM Layout,Quick Bites,Biryani,1587
+1094,Dominos,No,Yes,3.4,1015,Koramangala,"Pub, Bar",Burgers,830
+1095,KFC,No,Yes,3.3,1068,Whitefield,Café,North Indian,465
+1096,Paradise Biryani,Yes,Yes,3.9,975,HSR Layout,Casual Dining,South Indian,1259
+1097,Paradise Biryani,No,Yes,4.0,1052,Whitefield,Quick Bites,Biryani,257
+1098,McDonald's,Yes,No,4.5,634,Indiranagar,Quick Bites,Burgers,252
+1099,Pizza Hut,Yes,No,3.4,211,HSR Layout,"Pub, Bar",South Indian,1657
+1100,Social,Yes,No,4.2,915,Whitefield,Quick Bites,North Indian,1624
+1101,Barbeque Nation,Yes,Yes,4.3,495,MG Road,"Pub, Bar",Biryani,656
+1102,KFC,No,No,4.8,611,HSR Layout,Quick Bites,Biryani,1540
+1103,Empire Restaurant,Yes,Yes,4.3,978,Indiranagar,Delivery Only,South Indian,924
+1104,Chai Point,No,No,3.6,853,BTM Layout,Quick Bites,Continental,832
+1105,Dominos,No,Yes,3.5,275,Indiranagar,Quick Bites,North Indian,263
+1106,Dominos,No,Yes,3.3,348,Whitefield,Casual Dining,Continental,1440
+1107,Paradise Biryani,No,Yes,4.2,151,Indiranagar,Café,South Indian,376
+1108,Chai Point,No,Yes,4.1,115,Koramangala,Delivery Only,Continental,1198
+1109,KFC,No,Yes,3.4,1306,Koramangala,Café,Fast Food,598
+1110,KFC,Yes,Yes,4.1,494,Jayanagar,Quick Bites,Burgers,1049
+1111,Social,No,Yes,4.4,1100,MG Road,Delivery Only,Continental,1451
+1112,Dominos,No,No,4.0,1181,BTM Layout,Casual Dining,Desserts,1351
+1113,Paradise Biryani,No,Yes,3.6,896,Whitefield,Café,Fast Food,288
+1114,Chai Point,Yes,Yes,3.7,1040,MG Road,Delivery Only,Desserts,1794
+1115,McDonald's,No,No,3.3,1314,Indiranagar,Delivery Only,Burgers,1008
+1116,Social,Yes,Yes,4.2,1336,HSR Layout,Casual Dining,Fast Food,783
+1117,Chai Point,Yes,No,3.6,818,Jayanagar,"Pub, Bar",Biryani,1496
+1118,Chai Point,Yes,Yes,4.8,28,Koramangala,Casual Dining,North Indian,1309
+1119,Chai Point,Yes,Yes,3.6,482,Indiranagar,"Pub, Bar",Biryani,281
+1120,Empire Restaurant,Yes,Yes,4.8,143,Indiranagar,Café,Desserts,402
+1121,Barbeque Nation,No,Yes,4.1,886,BTM Layout,Delivery Only,Burgers,834
+1122,Pizza Hut,Yes,No,4.3,1319,BTM Layout,Quick Bites,North Indian,1553
+1123,Social,Yes,Yes,4.0,266,MG Road,Café,North Indian,523
+1124,Dominos,No,Yes,3.9,521,HSR Layout,Delivery Only,North Indian,1592
+1125,Truffles,No,No,4.5,176,Koramangala,Café,Burgers,1242
+1126,Chai Point,No,No,3.3,594,HSR Layout,Quick Bites,Continental,1086
+1127,Social,No,Yes,3.8,643,Whitefield,"Pub, Bar",North Indian,670
+1128,Empire Restaurant,Yes,Yes,3.3,1149,MG Road,"Pub, Bar",Continental,427
+1129,Empire Restaurant,Yes,No,4.6,876,Whitefield,"Pub, Bar",North Indian,866
+1130,Chai Point,Yes,Yes,3.9,1397,Jayanagar,Café,Fast Food,512
+1131,McDonald's,No,Yes,3.6,441,MG Road,Café,Burgers,215
+1132,Pizza Hut,No,Yes,3.8,321,MG Road,"Pub, Bar",Burgers,1204
+1133,KFC,No,Yes,3.2,440,Koramangala,Delivery Only,Biryani,282
+1134,KFC,No,No,3.2,1375,Whitefield,Quick Bites,Continental,1395
+1135,Pizza Hut,Yes,No,4.7,661,Jayanagar,"Pub, Bar",North Indian,353
+1136,Social,Yes,Yes,3.5,702,BTM Layout,Casual Dining,Burgers,572
+1137,KFC,Yes,Yes,4.3,118,Whitefield,"Pub, Bar",South Indian,297
+1138,Pizza Hut,No,No,4.5,1450,MG Road,Delivery Only,Fast Food,1196
+1139,Chai Point,No,No,4.7,1264,Jayanagar,Casual Dining,North Indian,915
+1140,McDonald's,Yes,No,4.4,28,Indiranagar,Café,Burgers,1227
+1141,Empire Restaurant,Yes,No,3.5,1054,BTM Layout,Café,Burgers,815
+1142,Barbeque Nation,No,No,4.2,434,HSR Layout,"Pub, Bar",Biryani,402
+1143,Chai Point,Yes,No,4.0,1134,HSR Layout,Café,Burgers,225
+1144,Pizza Hut,No,No,4.7,633,Koramangala,Quick Bites,Biryani,1694
+1145,Social,Yes,No,4.5,428,Indiranagar,Delivery Only,Biryani,1145
+1146,Barbeque Nation,No,Yes,3.9,558,HSR Layout,Quick Bites,Fast Food,1324
+1147,McDonald's,Yes,Yes,4.7,289,Indiranagar,Casual Dining,Desserts,1008
+1148,KFC,Yes,No,3.7,764,Jayanagar,Quick Bites,North Indian,1007
+1149,McDonald's,No,Yes,4.0,1099,Koramangala,Casual Dining,North Indian,1183
+1150,Pizza Hut,No,Yes,4.2,1223,MG Road,"Pub, Bar",Continental,627
+1151,Barbeque Nation,Yes,No,3.4,236,Whitefield,Café,Fast Food,707
+1152,Social,Yes,No,3.8,1127,HSR Layout,"Pub, Bar",Desserts,1589
+1153,Paradise Biryani,No,No,4.3,1018,HSR Layout,"Pub, Bar",Fast Food,1635
+1154,Social,No,No,4.0,271,BTM Layout,"Pub, Bar",Burgers,808
+1155,Paradise Biryani,Yes,Yes,4.6,799,Indiranagar,Café,North Indian,1529
+1156,KFC,No,No,3.2,1368,BTM Layout,Delivery Only,Continental,1157
+1157,Social,Yes,No,3.7,507,BTM Layout,Café,South Indian,319
+1158,Paradise Biryani,No,No,4.8,927,Koramangala,Café,North Indian,1068
+1159,Dominos,Yes,Yes,3.9,710,BTM Layout,Delivery Only,Biryani,1287
+1160,McDonald's,Yes,Yes,4.3,727,Whitefield,Delivery Only,Biryani,359
+1161,KFC,Yes,Yes,3.5,354,Whitefield,Quick Bites,Biryani,322
+1162,McDonald's,No,No,3.6,825,HSR Layout,Delivery Only,North Indian,866
+1163,KFC,Yes,Yes,4.1,584,MG Road,Delivery Only,North Indian,983
+1164,Barbeque Nation,Yes,No,3.9,309,Whitefield,Café,South Indian,1101
+1165,Dominos,No,Yes,4.9,230,Koramangala,Quick Bites,Fast Food,863
+1166,Pizza Hut,No,Yes,3.3,1323,Whitefield,Café,Continental,486
+1167,Dominos,No,Yes,3.9,227,BTM Layout,Quick Bites,North Indian,1321
+1168,Barbeque Nation,No,Yes,4.7,337,Koramangala,Casual Dining,North Indian,825
+1169,Paradise Biryani,No,No,3.8,652,Whitefield,Quick Bites,Desserts,582
+1170,Empire Restaurant,No,Yes,3.6,1307,MG Road,Delivery Only,Continental,798
+1171,Barbeque Nation,No,No,4.7,289,Indiranagar,Café,Burgers,273
+1172,Pizza Hut,No,Yes,4.1,713,HSR Layout,"Pub, Bar",Burgers,1016
+1173,Barbeque Nation,Yes,Yes,3.9,1249,MG Road,Delivery Only,Continental,574
+1174,KFC,No,Yes,3.3,830,Whitefield,Café,Fast Food,1233
+1175,Barbeque Nation,Yes,Yes,4.0,253,MG Road,Delivery Only,North Indian,522
+1176,Paradise Biryani,Yes,Yes,3.4,1229,BTM Layout,"Pub, Bar",Continental,483
+1177,McDonald's,No,No,4.1,642,Indiranagar,"Pub, Bar",Biryani,950
+1178,McDonald's,Yes,Yes,4.0,121,Whitefield,Café,South Indian,734
+1179,Chai Point,No,Yes,4.3,1174,Jayanagar,Quick Bites,North Indian,1619
+1180,Dominos,Yes,Yes,3.5,1165,HSR Layout,Casual Dining,Desserts,1067
+1181,Dominos,Yes,Yes,4.3,20,BTM Layout,Delivery Only,South Indian,176
+1182,Paradise Biryani,No,No,4.5,802,Indiranagar,Café,Continental,1057
+1183,Social,Yes,No,3.5,1349,Jayanagar,Casual Dining,South Indian,451
+1184,Truffles,No,No,3.7,99,HSR Layout,Casual Dining,Continental,577
+1185,McDonald's,No,No,3.9,1244,MG Road,Café,Burgers,315
+1186,Pizza Hut,No,No,4.1,1266,Whitefield,Quick Bites,Burgers,161
+1187,Paradise Biryani,Yes,No,4.6,195,BTM Layout,Casual Dining,Continental,1606
+1188,KFC,No,Yes,4.9,322,BTM Layout,"Pub, Bar",Fast Food,722
+1189,KFC,Yes,Yes,4.1,514,HSR Layout,"Pub, Bar",Biryani,436
+1190,Chai Point,Yes,No,3.2,1130,Koramangala,Quick Bites,Burgers,295
+1191,Chai Point,Yes,Yes,4.5,82,Jayanagar,Delivery Only,Desserts,1414
+1192,Pizza Hut,No,Yes,3.9,1304,HSR Layout,Casual Dining,Fast Food,396
+1193,Social,Yes,No,3.7,1024,Jayanagar,Quick Bites,Continental,1776
+1194,Barbeque Nation,Yes,No,4.8,645,HSR Layout,Quick Bites,Continental,443
+1195,McDonald's,Yes,No,4.6,603,Jayanagar,Delivery Only,Desserts,387
+1196,Barbeque Nation,Yes,No,3.6,1338,Jayanagar,"Pub, Bar",Desserts,808
+1197,Pizza Hut,Yes,No,3.7,731,BTM Layout,Café,South Indian,1190
+1198,KFC,Yes,Yes,3.4,1030,Whitefield,Casual Dining,South Indian,753
+1199,Social,Yes,No,4.4,1153,MG Road,Casual Dining,Biryani,1164
+1200,McDonald's,Yes,Yes,4.4,1279,Koramangala,"Pub, Bar",South Indian,1498
+1201,McDonald's,Yes,Yes,3.4,276,Indiranagar,"Pub, Bar",South Indian,1307
+1202,Social,No,No,4.2,326,Whitefield,Quick Bites,Biryani,1335
+1203,Chai Point,No,No,3.5,483,Whitefield,Quick Bites,Biryani,250
+1204,Paradise Biryani,No,No,3.5,1271,Koramangala,"Pub, Bar",Continental,840
+1205,Empire Restaurant,No,Yes,3.8,350,Koramangala,Café,Desserts,1369
+1206,Barbeque Nation,Yes,No,4.3,494,Indiranagar,Quick Bites,Biryani,1270
+1207,Chai Point,Yes,No,4.7,1091,BTM Layout,Quick Bites,North Indian,1217
+1208,Empire Restaurant,Yes,Yes,3.2,1320,Whitefield,Café,Biryani,862
+1209,Dominos,Yes,Yes,3.8,989,Whitefield,Quick Bites,Desserts,1349
+1210,Truffles,No,No,3.6,1471,Jayanagar,"Pub, Bar",Continental,954
+1211,Pizza Hut,Yes,Yes,3.4,803,MG Road,Café,Fast Food,1458
+1212,Social,No,No,3.4,682,Indiranagar,Delivery Only,North Indian,1156
+1213,McDonald's,No,Yes,3.8,26,Whitefield,Quick Bites,Fast Food,336
+1214,Truffles,Yes,No,3.4,1147,Indiranagar,"Pub, Bar",South Indian,802
+1215,KFC,Yes,Yes,4.3,158,BTM Layout,Casual Dining,South Indian,901
+1216,Social,Yes,No,3.4,1255,Whitefield,Café,Fast Food,744
+1217,McDonald's,Yes,Yes,3.4,75,MG Road,Quick Bites,North Indian,621
+1218,Paradise Biryani,No,Yes,4.0,1414,BTM Layout,Delivery Only,Continental,838
+1219,McDonald's,Yes,No,3.6,659,Koramangala,Quick Bites,Desserts,258
+1220,Barbeque Nation,Yes,Yes,3.7,812,MG Road,"Pub, Bar",North Indian,1572
+1221,Barbeque Nation,No,No,3.8,1451,Koramangala,Café,Fast Food,746
+1222,Pizza Hut,Yes,Yes,4.2,36,HSR Layout,Delivery Only,Desserts,202
+1223,Barbeque Nation,No,No,3.4,86,Whitefield,"Pub, Bar",Desserts,912
+1224,Barbeque Nation,No,Yes,4.7,1290,Whitefield,"Pub, Bar",Desserts,1345
+1225,KFC,No,No,4.9,299,Indiranagar,"Pub, Bar",Biryani,923
+1226,Empire Restaurant,No,No,4.5,1372,HSR Layout,Delivery Only,South Indian,1555
+1227,Pizza Hut,No,Yes,3.3,524,Koramangala,Quick Bites,South Indian,1339
+1228,Chai Point,Yes,No,4.6,836,HSR Layout,Delivery Only,Continental,872
+1229,Dominos,Yes,No,4.2,730,Jayanagar,"Pub, Bar",Desserts,1596
+1230,Pizza Hut,No,Yes,3.9,569,HSR Layout,Quick Bites,South Indian,1472
+1231,Barbeque Nation,Yes,Yes,3.4,1230,Whitefield,Café,Biryani,1139
+1232,Barbeque Nation,Yes,Yes,3.4,1237,Indiranagar,Café,Continental,1730
+1233,KFC,No,Yes,3.9,462,Jayanagar,Quick Bites,Biryani,1524
+1234,Dominos,Yes,No,4.3,352,HSR Layout,Café,Desserts,677
+1235,McDonald's,Yes,Yes,3.4,938,Indiranagar,Casual Dining,North Indian,257
+1236,Dominos,Yes,Yes,3.3,1198,BTM Layout,Casual Dining,Fast Food,1204
+1237,Social,Yes,No,4.8,884,Whitefield,Café,Desserts,892
+1238,Pizza Hut,No,Yes,4.8,472,Indiranagar,Café,Desserts,256
+1239,Paradise Biryani,No,Yes,4.8,1444,BTM Layout,Café,Burgers,1687
+1240,McDonald's,No,Yes,4.3,1431,BTM Layout,Delivery Only,Biryani,1065
+1241,Pizza Hut,Yes,No,4.9,290,Koramangala,"Pub, Bar",Continental,503
+1242,McDonald's,No,No,3.9,636,Whitefield,Casual Dining,Fast Food,996
+1243,Barbeque Nation,No,No,3.7,242,BTM Layout,"Pub, Bar",South Indian,1385
+1244,Paradise Biryani,No,No,4.8,799,MG Road,Quick Bites,South Indian,1153
+1245,Chai Point,No,Yes,3.4,842,Jayanagar,Quick Bites,South Indian,413
+1246,Chai Point,No,Yes,4.3,860,MG Road,Delivery Only,Desserts,844
+1247,Social,No,No,4.5,740,BTM Layout,"Pub, Bar",Burgers,1775
+1248,Empire Restaurant,Yes,Yes,4.4,161,Whitefield,Delivery Only,Biryani,300
+1249,Social,No,No,4.7,265,Indiranagar,Casual Dining,Burgers,1731
+1250,Dominos,No,No,4.6,1265,BTM Layout,Quick Bites,Desserts,167
+1251,Paradise Biryani,No,No,3.6,1418,HSR Layout,Casual Dining,Biryani,1218
+1252,KFC,No,No,3.3,900,Indiranagar,Quick Bites,Fast Food,210
+1253,Barbeque Nation,No,No,4.2,1438,BTM Layout,Quick Bites,North Indian,769
+1254,Dominos,Yes,Yes,3.8,686,Koramangala,Café,Desserts,1312
+1255,Paradise Biryani,Yes,Yes,3.6,1161,MG Road,Quick Bites,Desserts,1798
+1256,McDonald's,No,Yes,4.4,601,HSR Layout,Casual Dining,Continental,879
+1257,Social,No,Yes,3.2,1200,HSR Layout,Casual Dining,Burgers,1226
+1258,Chai Point,No,Yes,4.8,705,Indiranagar,Café,Fast Food,1674
+1259,Empire Restaurant,No,Yes,4.6,1380,Koramangala,Quick Bites,Burgers,855
+1260,Social,Yes,No,4.2,44,Koramangala,Quick Bites,Biryani,1260
+1261,Social,Yes,No,4.2,117,Indiranagar,Quick Bites,North Indian,1694
+1262,Chai Point,Yes,No,4.8,220,BTM Layout,Café,South Indian,950
+1263,Truffles,No,No,4.6,440,Indiranagar,Quick Bites,Burgers,1516
+1264,Chai Point,No,No,4.9,95,BTM Layout,Quick Bites,Fast Food,1107
+1265,Dominos,Yes,No,4.4,704,HSR Layout,Delivery Only,Fast Food,1330
+1266,Barbeque Nation,Yes,No,4.9,967,MG Road,Casual Dining,Continental,570
+1267,Social,Yes,No,4.1,1433,MG Road,Casual Dining,Fast Food,228
+1268,Empire Restaurant,No,No,3.8,1440,HSR Layout,Café,Continental,242
+1269,Empire Restaurant,Yes,Yes,4.2,106,MG Road,Café,Fast Food,637
+1270,Social,Yes,No,4.0,1265,MG Road,"Pub, Bar",North Indian,1724
+1271,McDonald's,Yes,Yes,3.5,1426,Indiranagar,Café,Desserts,1656
+1272,Social,Yes,No,3.2,476,MG Road,"Pub, Bar",South Indian,220
+1273,Truffles,Yes,No,3.5,1303,Indiranagar,Café,Desserts,626
+1274,Dominos,Yes,No,3.6,77,Indiranagar,Quick Bites,North Indian,676
+1275,Dominos,No,Yes,4.1,964,BTM Layout,Casual Dining,Desserts,739
+1276,Pizza Hut,Yes,Yes,3.5,286,Jayanagar,"Pub, Bar",Desserts,1334
+1277,Empire Restaurant,Yes,Yes,3.2,34,MG Road,Café,Fast Food,1656
+1278,Barbeque Nation,Yes,No,3.6,616,BTM Layout,Casual Dining,Biryani,1581
+1279,Dominos,No,No,3.2,925,Jayanagar,Delivery Only,Fast Food,413
+1280,KFC,Yes,Yes,3.5,279,Jayanagar,Café,Burgers,582
+1281,Truffles,Yes,Yes,4.3,897,Jayanagar,"Pub, Bar",Burgers,1105
+1282,KFC,Yes,No,3.2,28,Jayanagar,Casual Dining,Fast Food,1157
+1283,Pizza Hut,Yes,No,3.8,784,Jayanagar,Casual Dining,Fast Food,1362
+1284,Truffles,No,Yes,3.5,30,Whitefield,"Pub, Bar",South Indian,1198
+1285,Barbeque Nation,Yes,Yes,3.2,1320,HSR Layout,"Pub, Bar",South Indian,1306
+1286,Dominos,Yes,No,3.6,795,Jayanagar,Quick Bites,Continental,1575
+1287,Dominos,No,Yes,3.4,31,Indiranagar,Delivery Only,Burgers,1375
+1288,Paradise Biryani,Yes,Yes,4.0,129,Whitefield,Café,Desserts,737
+1289,Barbeque Nation,No,Yes,4.2,368,Indiranagar,Quick Bites,Burgers,1408
+1290,Paradise Biryani,No,No,3.3,769,MG Road,Quick Bites,North Indian,606
+1291,Truffles,Yes,No,3.4,829,HSR Layout,Delivery Only,Fast Food,1722
+1292,Paradise Biryani,Yes,No,3.7,1113,BTM Layout,Quick Bites,Fast Food,362
+1293,Empire Restaurant,No,No,4.7,98,Indiranagar,Casual Dining,Fast Food,1031
+1294,Barbeque Nation,No,Yes,4.4,1172,Jayanagar,Café,Biryani,772
+1295,McDonald's,Yes,No,3.9,1030,Whitefield,Delivery Only,Burgers,853
+1296,Dominos,Yes,Yes,4.4,688,Koramangala,Quick Bites,Continental,1627
+1297,Pizza Hut,No,No,3.4,926,Indiranagar,"Pub, Bar",Biryani,1089
+1298,McDonald's,Yes,No,3.3,834,Indiranagar,"Pub, Bar",Biryani,548
+1299,Social,Yes,Yes,3.7,598,Jayanagar,Casual Dining,North Indian,391
+1300,Pizza Hut,No,Yes,4.7,511,Koramangala,Casual Dining,Burgers,945
+1301,Barbeque Nation,No,Yes,3.7,435,Whitefield,Casual Dining,Continental,525
+1302,Pizza Hut,Yes,No,4.7,674,HSR Layout,"Pub, Bar",North Indian,1539
+1303,McDonald's,No,No,4.9,789,Indiranagar,Casual Dining,North Indian,778
+1304,Chai Point,No,Yes,4.5,78,Koramangala,"Pub, Bar",Continental,1159
+1305,Paradise Biryani,No,Yes,4.7,848,BTM Layout,Café,Fast Food,1102
+1306,KFC,Yes,No,3.9,664,Jayanagar,Delivery Only,South Indian,983
+1307,Pizza Hut,Yes,Yes,3.5,1240,Koramangala,Café,Desserts,374
+1308,Barbeque Nation,No,No,4.7,357,Jayanagar,Delivery Only,Fast Food,372
+1309,Chai Point,No,No,3.8,716,BTM Layout,Delivery Only,Burgers,1149
+1310,KFC,Yes,Yes,3.3,1187,Whitefield,Delivery Only,Fast Food,1171
+1311,Paradise Biryani,No,Yes,3.5,695,Whitefield,Café,North Indian,810
+1312,KFC,Yes,No,3.2,982,Jayanagar,Café,Burgers,520
+1313,Paradise Biryani,No,No,4.5,406,HSR Layout,Casual Dining,Biryani,718
+1314,Barbeque Nation,No,Yes,4.2,1267,Koramangala,Café,Desserts,355
+1315,KFC,No,Yes,4.5,579,HSR Layout,Delivery Only,North Indian,1145
+1316,Chai Point,No,No,4.5,1263,HSR Layout,Delivery Only,Fast Food,629
+1317,McDonald's,Yes,Yes,3.6,1048,Koramangala,Café,Continental,1698
+1318,Barbeque Nation,No,No,3.3,126,Indiranagar,Quick Bites,South Indian,1415
+1319,McDonald's,No,Yes,3.5,334,Jayanagar,Quick Bites,Desserts,1024
+1320,Pizza Hut,Yes,Yes,4.2,1236,MG Road,Delivery Only,North Indian,1766
+1321,Pizza Hut,Yes,Yes,4.5,1355,HSR Layout,Delivery Only,Biryani,861
+1322,Dominos,Yes,No,4.8,700,Jayanagar,Delivery Only,Continental,761
+1323,Pizza Hut,No,No,3.6,1122,Jayanagar,"Pub, Bar",Fast Food,1516
+1324,Pizza Hut,No,No,3.5,646,HSR Layout,Casual Dining,Desserts,1303
+1325,Social,Yes,Yes,3.8,858,HSR Layout,Delivery Only,Continental,1285
+1326,KFC,Yes,Yes,4.1,1254,Indiranagar,Casual Dining,Desserts,1580
+1327,Barbeque Nation,No,No,3.2,267,MG Road,Café,Desserts,212
+1328,Empire Restaurant,No,Yes,3.3,720,Whitefield,Quick Bites,South Indian,561
+1329,Truffles,Yes,Yes,4.1,886,Jayanagar,Café,Biryani,749
+1330,Empire Restaurant,No,No,4.5,1308,BTM Layout,Café,Fast Food,306
+1331,Pizza Hut,Yes,Yes,4.6,262,MG Road,Café,Desserts,891
+1332,Empire Restaurant,No,Yes,4.5,1102,Koramangala,Café,North Indian,435
+1333,McDonald's,No,Yes,4.8,910,Koramangala,Casual Dining,Desserts,845
+1334,McDonald's,Yes,No,4.7,359,BTM Layout,Casual Dining,Biryani,567
+1335,Social,Yes,Yes,4.1,1339,Koramangala,Casual Dining,North Indian,1684
+1336,Empire Restaurant,No,Yes,4.5,1214,MG Road,Casual Dining,Biryani,497
+1337,Paradise Biryani,No,Yes,3.8,559,Indiranagar,Quick Bites,North Indian,1352
+1338,Dominos,No,Yes,4.9,566,HSR Layout,Quick Bites,Desserts,333
+1339,Chai Point,No,No,4.2,1231,MG Road,Delivery Only,Burgers,681
+1340,Dominos,Yes,No,4.8,181,Jayanagar,Café,Biryani,1691
+1341,Pizza Hut,Yes,No,4.6,453,Indiranagar,Café,South Indian,872
+1342,McDonald's,Yes,No,3.4,79,Whitefield,Casual Dining,Biryani,1479
+1343,Paradise Biryani,Yes,No,3.6,599,Whitefield,Delivery Only,North Indian,868
+1344,McDonald's,Yes,No,4.4,124,Jayanagar,Delivery Only,Biryani,315
+1345,Empire Restaurant,No,Yes,3.3,1441,Whitefield,Delivery Only,South Indian,908
+1346,Barbeque Nation,No,No,3.5,66,Jayanagar,Café,Fast Food,1318
+1347,Pizza Hut,No,No,4.8,78,Jayanagar,Casual Dining,Burgers,1782
+1348,Paradise Biryani,No,Yes,3.5,1477,Jayanagar,Café,Biryani,1671
+1349,KFC,Yes,Yes,3.9,1015,BTM Layout,Café,Desserts,545
+1350,Paradise Biryani,Yes,Yes,4.0,509,HSR Layout,Café,South Indian,1150
+1351,Chai Point,No,Yes,4.4,128,Indiranagar,"Pub, Bar",South Indian,359
+1352,Chai Point,No,Yes,4.6,1046,Whitefield,Quick Bites,North Indian,632
+1353,Chai Point,No,Yes,4.8,597,Koramangala,Quick Bites,North Indian,469
+1354,Paradise Biryani,Yes,No,4.4,238,Koramangala,Quick Bites,Fast Food,322
+1355,Truffles,No,No,4.8,475,MG Road,Quick Bites,South Indian,1606
+1356,Dominos,Yes,Yes,4.9,637,MG Road,"Pub, Bar",Fast Food,1579
+1357,Social,Yes,No,4.5,1270,BTM Layout,Quick Bites,Biryani,258
+1358,Chai Point,No,No,3.6,537,HSR Layout,Quick Bites,Continental,1278
+1359,KFC,No,No,4.8,1209,Jayanagar,Quick Bites,Continental,318
+1360,Dominos,No,Yes,4.1,38,BTM Layout,"Pub, Bar",Desserts,1019
+1361,McDonald's,Yes,No,3.5,1196,BTM Layout,"Pub, Bar",North Indian,918
+1362,Empire Restaurant,Yes,Yes,3.3,411,HSR Layout,"Pub, Bar",South Indian,1208
+1363,Social,Yes,No,4.1,1285,BTM Layout,"Pub, Bar",Desserts,1339
+1364,Barbeque Nation,No,No,3.8,1151,HSR Layout,"Pub, Bar",Fast Food,491
+1365,Pizza Hut,Yes,No,4.8,1254,Koramangala,"Pub, Bar",South Indian,592
+1366,Dominos,No,Yes,4.3,110,Koramangala,Delivery Only,South Indian,750
+1367,Pizza Hut,No,No,4.7,596,Whitefield,Quick Bites,North Indian,578
+1368,Barbeque Nation,Yes,No,4.3,1133,Indiranagar,Delivery Only,North Indian,777
+1369,Social,No,No,4.6,1383,Whitefield,Casual Dining,Burgers,998
+1370,Truffles,No,No,4.3,448,Whitefield,Casual Dining,South Indian,1113
+1371,Barbeque Nation,Yes,No,4.1,582,MG Road,Quick Bites,Burgers,614
+1372,Truffles,Yes,Yes,3.7,1114,Jayanagar,Café,Biryani,1739
+1373,McDonald's,No,No,3.3,227,BTM Layout,Casual Dining,Continental,375
+1374,Barbeque Nation,Yes,Yes,3.3,558,Indiranagar,"Pub, Bar",North Indian,323
+1375,KFC,No,Yes,4.8,83,BTM Layout,Café,South Indian,1225
+1376,Social,Yes,Yes,3.3,445,Indiranagar,Delivery Only,Desserts,1138
+1377,Social,Yes,Yes,4.2,188,Indiranagar,"Pub, Bar",Continental,277
+1378,KFC,Yes,No,3.3,1161,HSR Layout,Casual Dining,Desserts,1240
+1379,Barbeque Nation,Yes,Yes,4.9,101,HSR Layout,Café,Biryani,1230
+1380,Social,Yes,Yes,3.4,1402,Jayanagar,Café,Biryani,460
+1381,Barbeque Nation,Yes,Yes,4.3,278,MG Road,Casual Dining,South Indian,972
+1382,McDonald's,Yes,Yes,3.9,53,HSR Layout,Delivery Only,Biryani,581
+1383,Social,Yes,No,3.7,1085,BTM Layout,Casual Dining,Biryani,257
+1384,Barbeque Nation,Yes,Yes,3.6,1205,Jayanagar,Casual Dining,South Indian,158
+1385,Barbeque Nation,No,No,3.7,628,Jayanagar,"Pub, Bar",Continental,388
+1386,KFC,Yes,Yes,3.7,1177,Indiranagar,"Pub, Bar",Continental,1357
+1387,McDonald's,No,Yes,3.3,292,Jayanagar,Delivery Only,Continental,450
+1388,Barbeque Nation,No,No,4.2,1127,HSR Layout,Casual Dining,Burgers,843
+1389,Pizza Hut,No,Yes,4.5,1040,HSR Layout,Café,Continental,1649
+1390,Barbeque Nation,No,No,4.0,1359,MG Road,"Pub, Bar",Desserts,1481
+1391,Truffles,No,Yes,3.2,47,BTM Layout,"Pub, Bar",South Indian,739
+1392,Paradise Biryani,Yes,Yes,4.3,1086,HSR Layout,Quick Bites,North Indian,616
+1393,Barbeque Nation,Yes,Yes,3.9,1382,Whitefield,Casual Dining,Biryani,713
+1394,Pizza Hut,No,Yes,3.9,698,Jayanagar,Delivery Only,South Indian,328
+1395,Dominos,Yes,Yes,4.3,843,Jayanagar,Casual Dining,Continental,1212
+1396,Social,No,Yes,4.0,1080,Koramangala,Casual Dining,Desserts,1209
+1397,Chai Point,Yes,No,4.0,162,Jayanagar,Quick Bites,Burgers,920
+1398,KFC,Yes,Yes,4.6,1262,BTM Layout,Café,North Indian,860
+1399,Pizza Hut,No,No,4.3,1056,Koramangala,Delivery Only,Biryani,659
+1400,McDonald's,Yes,No,3.4,801,Koramangala,Quick Bites,Fast Food,716
+1401,Empire Restaurant,Yes,No,4.5,303,Koramangala,Casual Dining,Burgers,477
+1402,Truffles,No,Yes,4.0,221,BTM Layout,Delivery Only,Fast Food,1104
+1403,Truffles,No,No,4.9,299,Whitefield,Café,South Indian,460
+1404,Truffles,Yes,Yes,3.6,527,Whitefield,Delivery Only,North Indian,495
+1405,Truffles,No,Yes,4.0,250,Indiranagar,Delivery Only,Burgers,1379
+1406,Social,Yes,No,4.6,828,Whitefield,"Pub, Bar",South Indian,1673
+1407,Paradise Biryani,No,Yes,4.1,1012,Indiranagar,Café,South Indian,178
+1408,Social,No,Yes,4.5,666,HSR Layout,"Pub, Bar",South Indian,751
+1409,Paradise Biryani,Yes,Yes,4.6,881,BTM Layout,Casual Dining,Fast Food,233
+1410,Barbeque Nation,Yes,Yes,3.4,836,Koramangala,Delivery Only,Continental,454
+1411,Pizza Hut,Yes,Yes,4.1,1417,HSR Layout,Café,Continental,822
+1412,KFC,No,Yes,3.4,789,Indiranagar,Casual Dining,Biryani,914
+1413,Social,Yes,No,4.0,191,BTM Layout,Delivery Only,Burgers,1107
+1414,Chai Point,No,No,4.5,234,HSR Layout,Quick Bites,South Indian,1462
+1415,Barbeque Nation,Yes,Yes,4.5,1361,Koramangala,"Pub, Bar",Fast Food,360
+1416,KFC,Yes,No,4.8,560,Koramangala,Quick Bites,Burgers,535
+1417,Truffles,No,Yes,3.9,478,Indiranagar,Café,Continental,1042
+1418,Social,No,No,4.4,1451,BTM Layout,Delivery Only,Biryani,852
+1419,Social,No,No,4.5,21,Whitefield,Casual Dining,South Indian,1506
+1420,McDonald's,No,Yes,4.4,1218,Koramangala,Casual Dining,Desserts,1502
+1421,Paradise Biryani,Yes,No,4.0,538,HSR Layout,Quick Bites,Desserts,340
+1422,McDonald's,No,No,3.6,141,MG Road,Delivery Only,Continental,796
+1423,KFC,No,Yes,3.8,257,Koramangala,Café,South Indian,547
+1424,Paradise Biryani,Yes,No,4.4,1154,Jayanagar,Quick Bites,Desserts,307
+1425,McDonald's,Yes,Yes,3.8,539,Koramangala,Café,Fast Food,1668
+1426,Paradise Biryani,No,Yes,3.8,955,BTM Layout,Quick Bites,Desserts,898
+1427,Chai Point,Yes,No,4.4,604,HSR Layout,Delivery Only,North Indian,1632
+1428,Truffles,No,Yes,4.8,912,Whitefield,Delivery Only,Continental,248
+1429,Social,No,Yes,3.4,479,Jayanagar,"Pub, Bar",Continental,821
+1430,Pizza Hut,No,Yes,4.1,1465,HSR Layout,Delivery Only,South Indian,772
+1431,Empire Restaurant,No,Yes,4.5,399,Indiranagar,Delivery Only,Burgers,1399
+1432,KFC,No,No,4.1,683,Whitefield,Quick Bites,North Indian,1504
+1433,Barbeque Nation,No,No,4.2,1115,HSR Layout,Quick Bites,South Indian,327
+1434,Pizza Hut,Yes,No,4.6,1236,Indiranagar,Casual Dining,Burgers,1556
+1435,Dominos,Yes,No,4.1,145,Koramangala,Delivery Only,North Indian,922
+1436,McDonald's,Yes,No,3.2,622,Indiranagar,"Pub, Bar",Burgers,1468
+1437,Chai Point,No,No,4.2,942,MG Road,Café,Biryani,1317
+1438,Chai Point,No,Yes,3.9,703,Indiranagar,"Pub, Bar",Desserts,1077
+1439,Chai Point,No,Yes,4.3,838,Koramangala,Café,North Indian,643
+1440,Dominos,Yes,Yes,3.8,316,HSR Layout,Quick Bites,Biryani,663
+1441,KFC,Yes,No,3.6,514,Jayanagar,Café,South Indian,1063
+1442,McDonald's,No,Yes,4.0,77,Indiranagar,Casual Dining,South Indian,903
+1443,Chai Point,Yes,No,3.7,1409,MG Road,Quick Bites,South Indian,835
+1444,Truffles,No,Yes,3.4,205,Whitefield,Café,North Indian,453
+1445,Paradise Biryani,Yes,Yes,4.3,379,MG Road,Casual Dining,Burgers,910
+1446,Social,No,Yes,4.6,522,HSR Layout,Casual Dining,Burgers,877
+1447,Chai Point,Yes,No,3.3,898,Indiranagar,"Pub, Bar",Fast Food,493
+1448,Pizza Hut,No,Yes,3.8,592,Indiranagar,Café,Burgers,1367
+1449,Chai Point,No,Yes,3.8,104,Whitefield,Casual Dining,Continental,222
+1450,Pizza Hut,No,No,3.4,1188,Jayanagar,Delivery Only,Fast Food,1653
+1451,Chai Point,No,No,3.2,95,Jayanagar,Café,Desserts,190
+1452,Chai Point,No,Yes,3.3,116,BTM Layout,Café,Biryani,844
+1453,Barbeque Nation,No,No,4.1,1006,HSR Layout,"Pub, Bar",Biryani,1737
+1454,Truffles,Yes,Yes,4.9,969,Indiranagar,"Pub, Bar",Burgers,700
+1455,KFC,Yes,No,4.2,584,Jayanagar,Quick Bites,Continental,718
+1456,Social,Yes,Yes,3.6,605,BTM Layout,"Pub, Bar",Desserts,379
+1457,Pizza Hut,Yes,Yes,3.4,651,Koramangala,Café,North Indian,224
+1458,Chai Point,No,Yes,3.2,920,Whitefield,Quick Bites,South Indian,1095
+1459,Barbeque Nation,Yes,Yes,3.8,1037,Whitefield,Quick Bites,Desserts,1504
+1460,Pizza Hut,Yes,Yes,4.4,331,BTM Layout,Casual Dining,Fast Food,1794
+1461,Empire Restaurant,No,No,4.0,759,HSR Layout,"Pub, Bar",Continental,818
+1462,Paradise Biryani,No,Yes,4.8,1283,HSR Layout,"Pub, Bar",Fast Food,216
+1463,Dominos,No,Yes,4.6,846,BTM Layout,Casual Dining,North Indian,891
+1464,Social,No,No,4.9,252,Koramangala,"Pub, Bar",Desserts,1020
+1465,Barbeque Nation,Yes,No,4.9,1158,BTM Layout,Delivery Only,Biryani,801
+1466,Truffles,No,Yes,4.5,324,HSR Layout,Delivery Only,Burgers,520
+1467,KFC,Yes,No,4.9,40,Jayanagar,Café,Biryani,210
+1468,Empire Restaurant,No,No,4.2,206,MG Road,Quick Bites,Fast Food,1000
+1469,Paradise Biryani,Yes,No,4.3,755,BTM Layout,Delivery Only,South Indian,686
+1470,Truffles,No,Yes,4.1,1331,MG Road,"Pub, Bar",Burgers,207
+1471,Truffles,No,No,3.8,1157,Indiranagar,Quick Bites,South Indian,913
+1472,Chai Point,Yes,No,3.9,1472,MG Road,Casual Dining,Desserts,1083
+1473,McDonald's,No,Yes,4.3,135,Indiranagar,Café,Continental,319
+1474,Dominos,Yes,Yes,3.2,216,BTM Layout,"Pub, Bar",Burgers,1787
+1475,Truffles,Yes,Yes,3.7,482,MG Road,Delivery Only,South Indian,1534
+1476,Pizza Hut,No,No,4.6,457,MG Road,Quick Bites,South Indian,1725
+1477,Chai Point,No,No,4.8,812,BTM Layout,Quick Bites,Continental,713
+1478,Dominos,No,Yes,3.4,385,MG Road,"Pub, Bar",Desserts,1410
+1479,Dominos,No,No,4.7,913,HSR Layout,Quick Bites,Burgers,458
+1480,Chai Point,No,No,4.7,473,Indiranagar,Café,Fast Food,414
+1481,Pizza Hut,Yes,No,4.5,57,Whitefield,Delivery Only,South Indian,488
+1482,Barbeque Nation,Yes,No,3.7,999,MG Road,Quick Bites,Desserts,296
+1483,Empire Restaurant,No,No,3.9,1031,Jayanagar,Casual Dining,Burgers,1400
+1484,McDonald's,Yes,Yes,4.6,1359,Koramangala,Casual Dining,Burgers,912
+1485,Dominos,No,No,3.4,270,Whitefield,Quick Bites,Fast Food,1161
+1486,Truffles,No,Yes,3.3,78,BTM Layout,Casual Dining,North Indian,1766
+1487,Social,Yes,No,4.5,464,BTM Layout,"Pub, Bar",South Indian,865
+1488,KFC,Yes,No,4.3,1086,Koramangala,Quick Bites,South Indian,1480
+1489,Paradise Biryani,Yes,Yes,3.7,849,BTM Layout,Quick Bites,Burgers,937
+1490,Barbeque Nation,No,No,4.4,662,Whitefield,Quick Bites,North Indian,928
+1491,Dominos,No,No,4.6,981,Jayanagar,Delivery Only,Burgers,1192
+1492,Barbeque Nation,No,No,4.0,252,HSR Layout,Café,Fast Food,1580
+1493,Social,Yes,No,4.8,1194,HSR Layout,Casual Dining,Continental,1047
+1494,Truffles,Yes,No,3.5,1371,MG Road,"Pub, Bar",Continental,1634
+1495,Truffles,Yes,No,4.3,1415,Whitefield,Delivery Only,Continental,1278
+1496,KFC,Yes,Yes,3.6,1394,Indiranagar,Café,Desserts,683
+1497,Chai Point,No,Yes,4.3,1485,BTM Layout,Casual Dining,Burgers,1195
+1498,KFC,No,No,3.8,1131,Indiranagar,Quick Bites,Biryani,712
+1499,Truffles,Yes,Yes,4.5,719,Whitefield,Delivery Only,Fast Food,1788
+1500,KFC,No,No,4.7,1052,Jayanagar,Casual Dining,South Indian,1558
